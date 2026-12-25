@@ -285,7 +285,7 @@ window.LESSONS = (window.LESSONS || []).concat([
       },
       {
         "zh": "站在桌子旁边的那个人是小李。",
-        "py": "Zhàn zài zhuōzi pángbiān de nàge rén shì xiǎo lǐ.",
+        "py": "Zhàn zài zhuōzi pángbiān de nàge rén shì Xiǎo Lǐ.",
         "vi": "Người đứng cạnh bàn là Tiểu Lý.",
         "note": ""
       },
@@ -1098,7 +1098,7 @@ window.LESSONS = (window.LESSONS || []).concat([
           ],
           [
             "除了这个行李箱以外，还有别的东西吗？",
-            "Chúle zhège xíngli xiāng yǐwài, hái yǒu biéde dōngxi ma?",
+            "Chúle zhège xínglixiāng yǐwài, hái yǒu biéde dōngxi ma?",
             "Ngoài chiếc vali này ra còn có đồ gì khác không?"
           ],
           [
@@ -1112,7 +1112,7 @@ window.LESSONS = (window.LESSONS || []).concat([
     "read": [
       {
         "zh": "这个假期我想去旅行。",
-        "py": "Zhège jiàqī wǒ xiǎng qù lǚ xíng.",
+        "py": "Zhège jiàqī wǒ xiǎng qù lǚxíng.",
         "vi": "Kỳ nghỉ này tôi muốn đi du lịch.",
         "note": ""
       },
@@ -1148,13 +1148,13 @@ window.LESSONS = (window.LESSONS || []).concat([
       },
       {
         "zh": "我对这次旅行很满意。",
-        "py": "Wǒ duì zhè cì lǚ xíng hěn mǎnyì.",
+        "py": "Wǒ duì zhè cì lǚxíng hěn mǎnyì.",
         "vi": "Tôi rất hài lòng với chuyến đi lần này.",
         "note": ""
       },
       {
         "zh": "这件衣服洗得很干净。",
-        "py": "Zhè jiàn yīfu xǐ dé hěn gānjìng.",
+        "py": "Zhè jiàn yīfu xǐ de hěn gānjìng.",
         "vi": "Chiếc áo này giặt rất sạch.",
         "note": ""
       }
@@ -1456,12 +1456,12 @@ window.LESSONS = (window.LESSONS || []).concat([
           ],
           [
             "房间里面热得很。",
-            "Fángjiān lǐmian rè dé hěn.",
+            "Fángjiān lǐmian rè de hěn.",
             "Trong phòng nóng lắm."
           ],
           [
             "我觉得爬山累得很。",
-            "Wǒ juéde pá shān lèi dé hěn.",
+            "Wǒ juéde pá shān lèi de hěn.",
             "Tôi thấy leo núi mệt lắm."
           ]
         ]
@@ -1512,7 +1512,7 @@ window.LESSONS = (window.LESSONS || []).concat([
         "ex": [
           [
             "你听完了音乐会就来我家吃饭。",
-            "Nǐ tīng wán le yīnyuè huì jiù lái wǒ jiā chī fàn.",
+            "Nǐ tīng wán le yīnyuèhuì jiù lái wǒ jiā chī fàn.",
             "Nghe xong hòa nhạc thì đến nhà tôi ăn cơm."
           ],
           [
@@ -1562,7 +1562,7 @@ window.LESSONS = (window.LESSONS || []).concat([
       },
       {
         "zh": "比赛八点开始，十点结束。",
-        "py": "Bǐ sài bā diǎn kāishǐ, shí diǎn jiéshù.",
+        "py": "Bǐsài bā diǎn kāishǐ, shí diǎn jiéshù.",
         "vi": "Trận đấu bắt đầu lúc tám giờ, kết thúc lúc mười giờ.",
         "note": ""
       }
@@ -1691,6 +1691,422 @@ window.LESSONS = (window.LESSONS || []).concat([
         ],
         "a": 1,
         "exp": "拍照 pāizhào = chụp ảnh."
+      }
+    ]
+  },
+  {
+    "id": "h3-06",
+    "level": "HSK3",
+    "n": 6,
+    "zh": "高铁上还可以点外卖",
+    "vi": "Trên tàu cao tốc còn có thể đặt đồ ăn mang đi",
+    "src": "HSK3 3.0 BÀI 6.pptx",
+    "pron": [
+      "小心 xiǎoxīn: j, q, x chỉ ghép với vần i hoặc ü; u sau chúng thực chất là ü.",
+      "迟到 chídào: âm đầu ch là âm cong lưỡi, đầu lưỡi cuốn lên, khác với z, c, s.",
+      "放假 fàngjià: hai thanh 4 liền nhau, âm tiết đầu rơi mạnh xuống nhưng không rơi hết, âm tiết sau rơi dứt khoát."
+    ],
+    "writing": [],
+    "vocab": [
+      [
+        "该",
+        "gāi",
+        "năng nguyện",
+        "nên, phải, đến lúc"
+      ],
+      [
+        "打算",
+        "dǎsuàn",
+        "động",
+        "dự định, định"
+      ],
+      [
+        "高铁",
+        "gāotiě",
+        "danh",
+        "tàu cao tốc"
+      ],
+      [
+        "行",
+        "xíng",
+        "động",
+        "được, ổn"
+      ],
+      [
+        "路口",
+        "lùkǒu",
+        "danh",
+        "ngã tư, giao lộ"
+      ],
+      [
+        "小心",
+        "xiǎoxīn",
+        "động",
+        "cẩn thận"
+      ],
+      [
+        "迟到",
+        "chídào",
+        "động",
+        "đến muộn"
+      ],
+      [
+        "红绿灯",
+        "hónglǜdēng",
+        "danh",
+        "đèn giao thông"
+      ],
+      [
+        "后来",
+        "hòulái",
+        "danh",
+        "về sau, sau đó"
+      ],
+      [
+        "急",
+        "jí",
+        "tính từ",
+        "vội, gấp, sốt ruột"
+      ],
+      [
+        "如果",
+        "rúguǒ",
+        "liên từ",
+        "nếu"
+      ],
+      [
+        "以前",
+        "yǐqián",
+        "danh",
+        "trước đây, trước (thời điểm nào)"
+      ],
+      [
+        "耳机",
+        "ěrjī",
+        "danh",
+        "tai nghe"
+      ],
+      [
+        "充电宝",
+        "chōngdiànbǎo",
+        "danh",
+        "sạc dự phòng"
+      ],
+      [
+        "常用",
+        "chángyòng",
+        "tính từ",
+        "thường dùng"
+      ],
+      [
+        "越",
+        "yuè",
+        "phó từ",
+        "càng (越来越: ngày càng)"
+      ],
+      [
+        "分开",
+        "fēnkāi",
+        "động",
+        "tách ra, chia ra"
+      ],
+      [
+        "检查",
+        "jiǎnchá",
+        "động",
+        "kiểm tra"
+      ],
+      [
+        "刷",
+        "shuā",
+        "động",
+        "quẹt, quét (thẻ)"
+      ],
+      [
+        "检票",
+        "jiǎnpiào",
+        "động",
+        "soát vé"
+      ],
+      [
+        "电梯",
+        "diàntī",
+        "danh",
+        "thang máy"
+      ],
+      [
+        "放假",
+        "fàngjià",
+        "động",
+        "nghỉ (lễ, hè…)"
+      ],
+      [
+        "沙发",
+        "shāfā",
+        "danh",
+        "sofa"
+      ],
+      [
+        "安静",
+        "ānjìng",
+        "tính từ",
+        "yên tĩnh"
+      ],
+      [
+        "选择",
+        "xuǎnzé",
+        "động",
+        "lựa chọn"
+      ],
+      [
+        "必须",
+        "bìxū",
+        "phó từ",
+        "phải, nhất định phải"
+      ]
+    ],
+    "grammar": [
+      {
+        "t": "Mẫu “该……了”",
+        "f": "该 + động từ + 了",
+        "e": "Biểu thị đã đến lúc phải làm một việc, thường dùng trong khẩu ngữ.",
+        "ex": [
+          [
+            "时间不早了，我们该去学校了。",
+            "Shíjiān bù zǎo le, wǒmen gāi qù xuéxiào le.",
+            "Không còn sớm nữa, chúng ta phải đến trường rồi."
+          ],
+          [
+            "已经十二点了，大家都该吃饭了。",
+            "Yǐjīng shí èr diǎn le, dàjiā dōu gāi chī fàn le.",
+            "Đã mười hai giờ rồi, mọi người nên ăn cơm thôi."
+          ],
+          [
+            "咱们该买去上海的票了。",
+            "Zánmen gāi mǎi qù shàng hǎi de piào le.",
+            "Chúng ta phải mua vé đi Thượng Hải thôi."
+          ]
+        ]
+      },
+      {
+        "t": "Câu phức giả định “如果……，就……”",
+        "f": "如果 + giả thiết，(chủ ngữ) + 就 + kết quả",
+        "e": "Vế sau 如果 nêu một giả thiết, vế sau 就 nêu kết quả sinh ra khi giả thiết đó xảy ra.",
+        "ex": [
+          [
+            "如果明天下雨，我就不去打篮球了。",
+            "Rúguǒ míngtiān xiàyǔ, wǒ jiù bú qù dǎ lánqiú le.",
+            "Nếu ngày mai mưa, tôi sẽ không đi chơi bóng rổ nữa."
+          ],
+          [
+            "如果还有时间，我就和你一起去超市。",
+            "Rúguǒ hái yǒushí jiān, wǒ jiù hé nǐ yìqǐ qù chāoshì.",
+            "Nếu còn thời gian, tôi sẽ cùng bạn đi siêu thị."
+          ],
+          [
+            "如果没走错，二十分钟以前就到了。",
+            "Rúguǒ méi zǒu cuò, èr shí fēn zhōng yǐqián jiù dào le.",
+            "Nếu không đi nhầm đường thì hai mươi phút trước đã tới rồi."
+          ]
+        ]
+      },
+      {
+        "t": "Cụm “越来越”",
+        "f": "越来越 + tính từ / động từ tâm lý",
+        "e": "Biểu thị mức độ thay đổi theo thời gian: “ngày càng”. Trước tính từ hay động từ tâm lý không thêm phó từ chỉ mức độ.",
+        "ex": [
+          [
+            "我的中文越来越好了。",
+            "Wǒ de Zhōngwén yuè lái yuè hǎo le.",
+            "Tiếng Trung của tôi ngày càng tốt."
+          ],
+          [
+            "天气越来越热了。",
+            "Tiānqì yuè lái yuè rè le.",
+            "Thời tiết ngày càng nóng."
+          ],
+          [
+            "前面的人越来越多。",
+            "Qiánmian de rén yuè lái yuè duō.",
+            "Phía trước người ngày càng đông."
+          ]
+        ]
+      }
+    ],
+    "read": [
+      {
+        "zh": "她打算假期去北京玩。",
+        "py": "Tā dǎsuàn jiàqī qù Běijīng wán.",
+        "vi": "Cô ấy dự định kỳ nghỉ sẽ đi Bắc Kinh chơi.",
+        "note": ""
+      },
+      {
+        "zh": "高铁很快，也很舒服。",
+        "py": "Gāotiě hěn kuài, yě hěn shūfu.",
+        "vi": "Tàu cao tốc rất nhanh, cũng rất thoải mái.",
+        "note": ""
+      },
+      {
+        "zh": "路上有冰，请小心！",
+        "py": "Lùshang yǒu bīng, qǐng xiǎoxīn!",
+        "vi": "Trên đường có băng, xin hãy cẩn thận!",
+        "note": ""
+      },
+      {
+        "zh": "你怎么迟到了？",
+        "py": "Nǐ zěnme chídào le?",
+        "vi": "Sao bạn lại đến muộn?",
+        "note": ""
+      },
+      {
+        "zh": "别急，慢慢来。",
+        "py": "Bié jí, màn màn lái.",
+        "vi": "Đừng vội, cứ từ từ.",
+        "note": ""
+      },
+      {
+        "zh": "我需要刷卡才能进公司。",
+        "py": "Wǒ xūyào shuā kǎ cái néng jìn gōngsī.",
+        "vi": "Tôi cần quẹt thẻ mới vào được công ty.",
+        "note": ""
+      },
+      {
+        "zh": "开车时我们必须注意红绿灯。",
+        "py": "Kāichē shí wǒmen bìxū zhùyì hónglǜdēng.",
+        "vi": "Khi lái xe chúng ta phải chú ý đèn giao thông.",
+        "note": ""
+      },
+      {
+        "zh": "图书馆里很安静。",
+        "py": "Tú shū guǎn lǐ hěn ānjìng.",
+        "vi": "Trong thư viện rất yên tĩnh.",
+        "note": ""
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Bài khóa 1: 李文和白家月打算怎么去上海？",
+        "o": [
+          "开车",
+          "坐飞机",
+          "坐高铁"
+        ],
+        "a": 2,
+        "exp": "Theo nội dung bài khóa 1, đáp án đúng là: 坐高铁."
+      },
+      {
+        "q": "Bài khóa 1: 李文觉得高铁怎么样？",
+        "o": [
+          "高铁票很贵",
+          "又快又舒服",
+          "买票不方便"
+        ],
+        "a": 1,
+        "exp": "Theo nội dung bài khóa 1, đáp án đúng là: 又快又舒服."
+      },
+      {
+        "q": "Bài khóa 2: 李文和白家月现在在哪儿？",
+        "o": [
+          "在高铁站",
+          "在出租车上",
+          "在刘明的车上"
+        ],
+        "a": 2,
+        "exp": "Theo nội dung bài khóa 2, đáp án đúng là: 在刘明的车上."
+      },
+      {
+        "q": "Bài khóa 2: 如果没走错，他们什么时候到？",
+        "o": [
+          "马上就到了",
+          "二十分钟以前就到了",
+          "一个小时以前就到了"
+        ],
+        "a": 1,
+        "exp": "Theo nội dung bài khóa 2, đáp án đúng là: 二十分钟以前就到了."
+      },
+      {
+        "q": "Bài khóa 3: 常用的东西李文放在哪里？",
+        "o": [
+          "手里",
+          "包里",
+          "行李箱里"
+        ],
+        "a": 1,
+        "exp": "Theo nội dung bài khóa 3, đáp án đúng là: 包里."
+      },
+      {
+        "q": "Bài khóa 3: 他们在哪里检票进站？",
+        "o": [
+          "车站门口",
+          "一层门口",
+          "二层检票口"
+        ],
+        "a": 2,
+        "exp": "Theo nội dung bài khóa 3, đáp án đúng là: 二层检票口."
+      },
+      {
+        "q": "Bài khóa 4: 白家月觉得坐高铁怎么样？",
+        "o": [
+          "高铁站很远",
+          "高铁上很舒服",
+          "高铁上人很多"
+        ],
+        "a": 1,
+        "exp": "Theo nội dung bài khóa 4, đáp án đúng là: 高铁上很舒服."
+      },
+      {
+        "q": "Bài khóa 4: 喜欢坐高铁的人多不多？",
+        "o": [
+          "不太多",
+          "有点儿多",
+          "越来越多"
+        ],
+        "a": 2,
+        "exp": "Theo nội dung bài khóa 4, đáp án đúng là: 越来越多."
+      },
+      {
+        "q": "“如果” (rúguǒ) có nghĩa là:",
+        "o": [
+          "vội, gấp, sốt ruột",
+          "thang máy",
+          "nếu",
+          "soát vé"
+        ],
+        "a": 2,
+        "exp": "如果 rúguǒ = nếu."
+      },
+      {
+        "q": "“quẹt, quét (thẻ)” trong tiếng Trung là:",
+        "o": [
+          "刷",
+          "越",
+          "急",
+          "该"
+        ],
+        "a": 0,
+        "exp": "刷 shuā = quẹt, quét (thẻ)."
+      },
+      {
+        "q": "“沙发” (shāfā) có nghĩa là:",
+        "o": [
+          "thang máy",
+          "sofa",
+          "càng (越来越: ngày càng)",
+          "cẩn thận"
+        ],
+        "a": 1,
+        "exp": "沙发 shāfā = sofa."
+      },
+      {
+        "q": "“được, ổn” trong tiếng Trung là:",
+        "o": [
+          "该",
+          "急",
+          "刷",
+          "行"
+        ],
+        "a": 3,
+        "exp": "行 xíng = được, ổn."
       }
     ]
   }

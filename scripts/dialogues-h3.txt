@@ -122,3 +122,135 @@
 课文|不知道你对中国的音乐有没有兴趣？|Không biết em có hứng thú với âm nhạc Trung Quốc không?
 课文|我送你一张明天下午音乐会的门票。|Chị tặng em một vé buổi hòa nhạc chiều mai.
 课文|音乐会七点多结束，你听完了音乐会就来我家吃饭，尝尝我做的中国菜。你觉得怎么样？|Hòa nhạc kết thúc sau bảy giờ, nghe xong em đến nhà chị ăn cơm, nếm thử món Trung Quốc chị nấu. Em thấy thế nào?
+
+@h3-06
+# Bài khóa 1 · Chọn cách đi Thượng Hải
+李文|家月，咱们该买去上海的票了。你打算怎么去上海？|Gia Nguyệt, chúng ta phải mua vé đi Thượng Hải rồi. Bạn định đi bằng cách nào?
+白家月|我还没坐过高铁，咱们坐高铁去，怎么样？|Mình chưa đi tàu cao tốc bao giờ, chúng ta đi tàu cao tốc nhé?
+李文|没问题，从北京到上海的高铁很多，非常方便。|Không vấn đề gì, từ Bắc Kinh đến Thượng Hải có rất nhiều chuyến tàu cao tốc, rất tiện.
+白家月|行！怎么买高铁票？|Được! Mua vé tàu cao tốc thế nào?
+李文|用手机App就能买。给我你的护照，我帮你买。|Dùng ứng dụng trên điện thoại là mua được. Đưa hộ chiếu của bạn cho tôi, tôi mua giúp.
+白家月|早就听说过高铁，终于可以坐了。|Nghe nói về tàu cao tốc từ lâu rồi, cuối cùng cũng được đi.
+李文|高铁又快又舒服，你一定会喜欢的。|Tàu cao tốc vừa nhanh vừa thoải mái, bạn chắc chắn sẽ thích.
+# Bài khóa 2 · Trên đường ra ga
+刘明|过了前面的路口就到高铁站了。|Qua ngã tư phía trước là đến ga tàu cao tốc rồi.
+李文|我看见了。马上就到了，这条路车很多，您小心点儿。|Cháu thấy rồi. Sắp đến nơi rồi, đường này nhiều xe, chú cẩn thận nhé.
+刘明|好，你们还有一个小时，应该不会迟到了。|Được, hai cháu còn một tiếng nữa, chắc sẽ không bị muộn đâu.
+李文|我发现这条路车多，红绿灯也多。|Cháu thấy đường này nhiều xe, đèn giao thông cũng nhiều.
+刘明|是啊，这条路我走过一次，后来再也不走了。|Ừ, đường này chú đi một lần rồi, sau đó không đi nữa.
+李文|那您今天怎么又走了这条路？|Vậy sao hôm nay chú lại đi đường này?
+刘明|我一急就走错了。如果没走错，二十分钟以前就到了。|Chú vội nên đi nhầm. Nếu không đi nhầm thì hai mươi phút trước đã đến rồi.
+# Bài khóa 3 · Vào ga
+白家月|李文，我的耳机没电了，你有充电宝吗？|Lý Văn, tai nghe của mình hết pin rồi, bạn có sạc dự phòng không?
+李文|有，这些常用的东西我都放在包里了，我给你拿。|Có, những thứ hay dùng này tôi đều để trong túi, tôi lấy cho bạn.
+白家月|前面的人越来越多。|Phía trước người ngày càng đông.
+李文|对，马上就进高铁站了。咱们一起，别分开。|Ừ, sắp vào ga rồi. Chúng ta đi cùng nhau, đừng đi lạc nhau.
+白家月|好，你检查一下，高铁票带好了吗？|Được, bạn kiểm tra xem vé tàu cao tốc mang đủ chưa?
+李文|不用拿票，刷护照就能检票进站。|Không cần lấy vé, quẹt hộ chiếu là soát vé vào ga được.
+白家月|去哪里检票？|Soát vé ở đâu?
+李文|检票口在二层，我们一会儿坐电梯上去。|Cổng soát vé ở tầng hai, lát nữa chúng ta đi thang máy lên.
+# Bài khóa 4 · Đi tàu cao tốc
+课文|这次放假，我去了北京，还去了上海。|Kỳ nghỉ này tôi đã đến Bắc Kinh, còn đến cả Thượng Hải.
+课文|我是从北京南站坐高铁去的上海。|Tôi đi tàu cao tốc từ ga Bắc Kinh Nam đến Thượng Hải.
+课文|我觉得坐在高铁上跟坐在家里的沙发上一样，又安静又舒服。|Tôi thấy ngồi trên tàu cao tốc giống như ngồi trên sofa ở nhà, vừa yên tĩnh vừa thoải mái.
+课文|坐累了就站一会儿，饿了就点外卖。|Ngồi mỏi thì đứng một lát, đói thì đặt đồ ăn.
+课文|对，你没听错，高铁上可以点外卖，只需要选好车站和想吃的东西，到站时不用下车，服务员就会给你拿过来。|Đúng, bạn không nghe nhầm đâu, trên tàu cao tốc có thể đặt đồ ăn, chỉ cần chọn ga và món muốn ăn, đến ga không cần xuống tàu, nhân viên sẽ mang tới cho bạn.
+课文|现在喜欢坐高铁的人越来越多。|Bây giờ người thích đi tàu cao tốc ngày càng nhiều.
+课文|我爸妈来中国旅游的时候，必须带他们也坐一次高铁。|Khi bố mẹ tôi đến Trung Quốc du lịch, nhất định phải đưa họ đi tàu cao tốc một lần.
+
+@h3-07
+# Bài khóa 1 · Mua xe đạp mới
+王一雪|这辆自行车是小雪八岁的时候买的，看起来有点儿旧了。|Chiếc xe đạp này mua lúc Tiểu Tuyết tám tuổi, trông hơi cũ rồi.
+刘明|是啊，她现在长高了，这辆车已经太矮了。|Ừ, giờ con bé cao lên rồi, chiếc xe này thấp quá rồi.
+王一雪|商场里开了一家自行车店，咱们给她买辆新的吧。|Trong trung tâm thương mại mới mở một cửa hàng xe đạp, chúng ta mua cho con chiếc mới nhé.
+刘明|好，咱们带小雪一起去，让她试一下。|Được, chúng ta dẫn Tiểu Tuyết đi cùng, cho con thử xe.
+王一雪|那今天就去吧！我也想再看看衣服。咱们怎么去？|Vậy hôm nay đi luôn đi! Em cũng muốn xem thêm quần áo. Chúng ta đi bằng gì?
+刘明|商场不远，咱们可以走着去。|Trung tâm thương mại không xa, chúng ta có thể đi bộ tới.
+# Bài khóa 2 · Chọn váy hay quần short
+王一雪|你看我穿这条黄色的短裤好看吗？|Anh xem em mặc chiếc quần short màu vàng này có đẹp không?
+刘明|大小合适，但我觉得那条裙子比短裤更好看。|Vừa cỡ, nhưng anh thấy chiếc váy kia đẹp hơn quần short.
+王一雪|裙子比短裤贵一点儿。|Váy đắt hơn quần short một chút.
+刘明|贵多少？|Đắt hơn bao nhiêu?
+王一雪|裙子480，短裤400。|Váy 480, quần short 400.
+刘明|裙子不比短裤贵多少，还是买裙子吧，你穿裙子更好看。|Váy cũng không đắt hơn quần short là bao, vẫn nên mua váy, em mặc váy đẹp hơn.
+王一雪|我多看看再决定。你看，那边有买二送一。|Em xem thêm rồi quyết định. Anh nhìn kìa, bên kia có khuyến mãi mua hai tặng một.
+# Bài khóa 3 · Mua trái cây
+老板|西瓜又大又新鲜，不甜不要钱！|Dưa hấu vừa to vừa tươi, không ngọt không lấy tiền!
+王一雪|西瓜看起来不错，怎么卖？|Dưa hấu trông ngon đấy, bán thế nào?
+老板|五块钱一公斤。来，您先尝尝这块冰西瓜，甜极了！|Năm tệ một ký. Nào, chị nếm miếng dưa hấu ướp lạnh này trước, ngọt cực kỳ!
+王一雪|是挺甜的，帮我选个大点儿的，再来两斤香蕉。|Đúng là khá ngọt, chọn giúp tôi quả to một chút, thêm hai cân chuối nữa.
+老板|一共五十八块五毛。|Tổng cộng năm mươi tám tệ rưỡi.
+王一雪|我买了这么多，便宜点儿吧。|Tôi mua nhiều như vậy, bớt chút đi.
+老板|您给我五十五吧，不能再便宜了。|Chị đưa tôi năm mươi lăm thôi, không thể rẻ hơn nữa.
+# Bài khóa 4 · Chọn tivi mới
+刘明|这几天我们在新家坐着看电视的时候，又发现了新问题。|Mấy hôm nay khi ngồi xem tivi ở nhà mới, chúng tôi lại phát hiện vấn đề mới.
+刘明|房子大了，电视看起来就有点儿小。|Nhà rộng ra nên tivi trông hơi nhỏ.
+刘明|这个电视是我们结婚时买的，是时候换个新电视了。|Chiếc tivi này mua hồi chúng tôi cưới, đã đến lúc đổi cái mới.
+刘明|今天我一直在网上选电视，没想到，现在的电视不但便宜，而且用着非常方便，有的电视叫它一声就能开机。|Hôm nay tôi chọn tivi trên mạng suốt, không ngờ tivi bây giờ không những rẻ mà còn dùng rất tiện, có cái gọi một tiếng là tự bật.
+刘明|我看了好几个，都很满意，晚上让一雪来决定吧。|Tôi xem mấy cái, đều rất ưng ý, tối nay để Nhất Tuyết quyết định.
+
+@h3-08
+# Bài khóa 1 · Gặp nhau ở nhà thi đấu
+李文|天中，最近常看见你来体育馆。|Thiên Trung, dạo này tôi hay thấy bạn đến nhà thi đấu.
+陈天中|我每天下午都来跑一个小时。|Chiều nào tôi cũng đến chạy một tiếng.
+李文|你的运动习惯真不错。|Thói quen vận động của bạn thật tốt.
+陈天中|因为我今年胖了十多斤，不能再胖下去了，有点儿不健康。|Vì năm nay tôi béo thêm hơn mười cân, không thể béo thêm nữa, hơi không khỏe mạnh.
+李文|我下课以后常去打羽毛球，你也来玩吧。|Sau giờ học tôi hay đi chơi cầu lông, bạn cũng đến chơi nhé.
+陈天中|我知道，但是你们的水平太高了。我打得不怎么样。|Tôi biết, nhưng trình độ các bạn cao quá. Tôi chơi không giỏi lắm.
+李文|没关系，我可以教你。|Không sao, tôi có thể dạy bạn.
+# Bài khóa 2 · Hỏi thăm bạn bị ốm
+安妮|你怎么了？看上去有点儿不舒服。|Bạn sao vậy? Trông có vẻ hơi khó chịu.
+陈天中|昨天游完泳以后，耳朵一直有点儿疼。|Sau khi bơi xong hôm qua, tai tôi cứ đau đau.
+安妮|是不是感冒了？发烧吗？|Có phải bị cảm rồi không? Có sốt không?
+陈天中|好像发低烧。|Hình như sốt nhẹ.
+安妮|我送你去医院，让医生检查一下吧。|Tôi đưa bạn đi bệnh viện, để bác sĩ khám xem.
+陈天中|我先回去睡一觉，可能休息休息就好了。|Tôi về ngủ một giấc trước, có lẽ nghỉ ngơi chút là khỏi.
+安妮|好吧，如果下午还发烧，就一定要去看医生。|Được rồi, nếu chiều vẫn sốt thì nhất định phải đi khám bác sĩ.
+陈天中|谢谢关心，我会注意的。|Cảm ơn đã quan tâm, tôi sẽ chú ý.
+# Bài khóa 3 · Thăm bạn ở bệnh viện
+安妮|你怎么突然住院了？大家都很担心你。|Sao bạn đột nhiên nhập viện vậy? Mọi người đều rất lo cho bạn.
+陈天中|我的腿疼了几个星期了，医生说需要住院做检查。|Chân tôi đau mấy tuần rồi, bác sĩ nói cần nằm viện để kiểm tra.
+安妮|你看起来一点儿也不像病人。|Trông bạn chẳng giống bệnh nhân chút nào.
+陈天中|是啊，我很少生病。我上次来医院已经过去差不多两年了。|Ừ, tôi rất ít khi ốm. Lần trước tôi đến bệnh viện đã gần hai năm rồi.
+安妮|你每天跑步，有时候还去游泳，是不是运动太多了？|Ngày nào bạn cũng chạy bộ, có lúc còn đi bơi, có phải vận động quá nhiều không?
+陈天中|医生也这么说，但是还得做完检查才能知道。|Bác sĩ cũng nói vậy, nhưng còn phải kiểm tra xong mới biết được.
+安妮|别担心！听医生的话，好好休息，你的腿一定能好。|Đừng lo! Nghe lời bác sĩ, nghỉ ngơi cho tốt, chân bạn nhất định sẽ khỏi.
+陈天中|谢谢。有人来看我，我就开心多了。|Cảm ơn. Có người đến thăm là tôi vui hơn nhiều.
+# Bài khóa 4 · Ngày xuất viện
+课文|今天我出院了。|Hôm nay tôi xuất viện rồi.
+课文|出院前，医生给我开了几种药，而且告诉了我吃药的方法。|Trước khi xuất viện, bác sĩ kê cho tôi mấy loại thuốc, còn dặn tôi cách uống thuốc.
+课文|有一种药需要每天睡前吃一次，其他几种每天吃三次，饭后吃。|Có một loại cần uống mỗi ngày một lần trước khi ngủ, mấy loại khác mỗi ngày uống ba lần, sau bữa ăn.
+课文|除了吃药，医生还说最重要的是多休息。|Ngoài uống thuốc, bác sĩ còn nói quan trọng nhất là nghỉ ngơi nhiều.
+课文|我都记在心里了，回家以后一定会多注意。|Tôi đều ghi nhớ trong lòng, về nhà nhất định sẽ chú ý nhiều hơn.
+课文|希望我的腿能快一点儿好。|Mong chân tôi sớm khỏi.
+
+@h3-09
+# Bài khóa 1 · Trả thẻ sinh viên
+李文|家月，对不起，我昨天忘了还你校园卡了。|Gia Nguyệt, xin lỗi, hôm qua tôi quên trả thẻ trường cho bạn.
+白家月|没关系。你怎么这么快就过来了？|Không sao. Sao bạn đến nhanh vậy?
+李文|我正在球场打球呢，接了你的电话就跑过来了。|Tôi đang chơi bóng ở sân, nghe điện thoại của bạn là chạy sang ngay.
+白家月|听说为了准备运动会，你们几个男生每天都练球。|Nghe nói để chuẩn bị cho đại hội thể thao, mấy bạn nam các bạn ngày nào cũng luyện bóng.
+李文|是啊！你打算参加运动会吗？|Đúng vậy! Bạn định tham gia đại hội thể thao không?
+白家月|我想参加网球比赛，最近一直在练习。|Mình muốn tham gia thi tennis, dạo này vẫn luôn luyện tập.
+李文|好，到时候我去看你的比赛。|Được, lúc đó tôi sẽ đến xem bạn thi đấu.
+# Bài khóa 2 · Rủ chơi cầu lông
+李文|家月，你跟我们一起打羽毛球吧？|Gia Nguyệt, bạn chơi cầu lông cùng chúng tôi nhé?
+白家月|我好多年没打羽毛球了，几乎忘了怎么打了。|Mình nhiều năm không chơi cầu lông rồi, gần như quên cách chơi.
+李文|不是比赛，打不好没关系。|Có phải thi đấu đâu, chơi không giỏi cũng không sao.
+白家月|这么多同学一起打，如果总是接不住球，就太不好意思了。|Nhiều bạn cùng chơi như vậy, nếu cứ không đỡ được cầu thì ngại lắm.
+李文|你想得太多了！大家打球只是为了锻炼身体。|Bạn nghĩ nhiều quá! Mọi người chơi chỉ để rèn luyện sức khỏe.
+白家月|我先自己练练吧，下周再跟你们一起打。|Mình tự luyện trước đã, tuần sau sẽ chơi cùng các bạn.
+李文|我在教天中打羽毛球，你可以过来跟我们一起练。|Tôi đang dạy Thiên Trung chơi cầu lông, bạn có thể qua luyện cùng chúng tôi.
+# Bài khóa 3 · Xem bóng đá
+陈天中|足球比赛已经开始了，快过来看吧。|Trận bóng đá đã bắt đầu rồi, mau lại xem đi.
+李文|你们先看，冰箱里有啤酒和饮料，我去拿一下。|Các bạn xem trước đi, trong tủ lạnh có bia và nước giải khát, tôi đi lấy.
+朋友|今天怎么回事？总是踢不进去！|Hôm nay sao vậy? Cứ đá mãi không vào!
+陈天中|几个老球员生病了，新球员第一次参加这么重要的比赛，太紧张了。|Mấy cầu thủ kỳ cựu bị ốm, cầu thủ mới lần đầu dự trận quan trọng thế này nên quá căng thẳng.
+李文|是啊，主要的球员没参加比赛，所以大家也都受到影响了。|Đúng vậy, các cầu thủ chủ lực không thi đấu nên ai cũng bị ảnh hưởng.
+朋友|越看越着急。我不看了，你们告诉我得分吧。|Càng xem càng sốt ruột. Tôi không xem nữa, các bạn báo tỉ số cho tôi nhé.
+# Bài khóa 4 · Thế vận hội
+课文|我喜欢看体育比赛，最爱看的就是奥运会。|Tôi thích xem thi đấu thể thao, thích nhất là Thế vận hội.
+课文|奥运会是世界上影响最大的体育比赛。|Thế vận hội là cuộc thi thể thao có sức ảnh hưởng lớn nhất thế giới.
+课文|从1896年到2024年，每次奥运会都有非常多的运动员参加。|Từ năm 1896 đến năm 2024, kỳ Thế vận hội nào cũng có rất nhiều vận động viên tham gia.
+课文|第一位参加奥运会的中国运动员是刘长春，他1932年参加了100米和200米短跑比赛。|Vận động viên Trung Quốc đầu tiên dự Thế vận hội là Lưu Trường Xuân, năm 1932 ông tham gia các cuộc thi chạy cự ly ngắn 100 mét và 200 mét.
+课文|虽然他没有得到好成绩，但是他让世界认识了中国。|Tuy ông không đạt thành tích tốt, nhưng ông đã giúp thế giới biết đến Trung Quốc.

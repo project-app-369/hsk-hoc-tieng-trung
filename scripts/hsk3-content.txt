@@ -212,3 +212,219 @@
 我对中国电影非常感兴趣。|Tôi rất hứng thú với phim Trung Quốc.|对…感兴趣: hứng thú với…
 我收到老师的邮件了。|Tôi đã nhận được email của thầy.|
 比赛八点开始，十点结束。|Trận đấu bắt đầu lúc tám giờ, kết thúc lúc mười giờ.|
+
+@h3-06|高铁上还可以点外卖|Trên tàu cao tốc còn có thể đặt đồ ăn mang đi
+%vocab
+该|gāi|năng nguyện|nên, phải, đến lúc
+打算|dǎsuàn|động|dự định, định
+高铁|gāotiě|danh|tàu cao tốc
+行|xíng|động|được, ổn
+路口|lùkǒu|danh|ngã tư, giao lộ
+小心|xiǎoxīn|động|cẩn thận
+迟到|chídào|động|đến muộn
+红绿灯|hónglǜdēng|danh|đèn giao thông
+后来|hòulái|danh|về sau, sau đó
+急|jí|tính từ|vội, gấp, sốt ruột
+如果|rúguǒ|liên từ|nếu
+以前|yǐqián|danh|trước đây, trước (thời điểm nào)
+耳机|ěrjī|danh|tai nghe
+充电宝|chōngdiànbǎo|danh|sạc dự phòng
+常用|chángyòng|tính từ|thường dùng
+越|yuè|phó từ|càng (越来越: ngày càng)
+分开|fēnkāi|động|tách ra, chia ra
+检查|jiǎnchá|động|kiểm tra
+刷|shuā|động|quẹt, quét (thẻ)
+检票|jiǎnpiào|động|soát vé
+电梯|diàntī|danh|thang máy
+放假|fàngjià|động|nghỉ (lễ, hè…)
+沙发|shāfā|danh|sofa
+安静|ānjìng|tính từ|yên tĩnh
+选择|xuǎnzé|động|lựa chọn
+必须|bìxū|phó từ|phải, nhất định phải
+%grammar
+## Mẫu “该……了”|该 + động từ + 了|Biểu thị đã đến lúc phải làm một việc, thường dùng trong khẩu ngữ.
+时间不早了，我们该去学校了。|Không còn sớm nữa, chúng ta phải đến trường rồi.
+已经十二点了，大家都该吃饭了。|Đã mười hai giờ rồi, mọi người nên ăn cơm thôi.
+咱们该买去上海的票了。|Chúng ta phải mua vé đi Thượng Hải thôi.
+## Câu phức giả định “如果……，就……”|如果 + giả thiết，(chủ ngữ) + 就 + kết quả|Vế sau 如果 nêu một giả thiết, vế sau 就 nêu kết quả sinh ra khi giả thiết đó xảy ra.
+如果明天下雨，我就不去打篮球了。|Nếu ngày mai mưa, tôi sẽ không đi chơi bóng rổ nữa.
+如果还有时间，我就和你一起去超市。|Nếu còn thời gian, tôi sẽ cùng bạn đi siêu thị.
+如果没走错，二十分钟以前就到了。|Nếu không đi nhầm đường thì hai mươi phút trước đã tới rồi.
+## Cụm “越来越”|越来越 + tính từ / động từ tâm lý|Biểu thị mức độ thay đổi theo thời gian: “ngày càng”. Trước tính từ hay động từ tâm lý không thêm phó từ chỉ mức độ.
+我的中文越来越好了。|Tiếng Trung của tôi ngày càng tốt.
+天气越来越热了。|Thời tiết ngày càng nóng.
+前面的人越来越多。|Phía trước người ngày càng đông.
+%read
+她打算假期去北京玩。|Cô ấy dự định kỳ nghỉ sẽ đi Bắc Kinh chơi.|
+高铁很快，也很舒服。|Tàu cao tốc rất nhanh, cũng rất thoải mái.|
+路上有冰，请小心！|Trên đường có băng, xin hãy cẩn thận!|
+你怎么迟到了？|Sao bạn lại đến muộn?|
+别急，慢慢来。|Đừng vội, cứ từ từ.|
+我需要刷卡才能进公司。|Tôi cần quẹt thẻ mới vào được công ty.|
+开车时我们必须注意红绿灯。|Khi lái xe chúng ta phải chú ý đèn giao thông.|
+图书馆里很安静。|Trong thư viện rất yên tĩnh.|
+
+@h3-07|那条裙子比短裤更好看|Chiếc váy đó đẹp hơn quần short
+%vocab
+辆|liàng|lượng từ|chiếc (dùng cho xe)
+自行车|zìxíngchē|danh|xe đạp
+旧|jiù|tính từ|cũ
+矮|ǎi|tính từ|thấp
+试|shì|động|thử
+黄色|huángsè|danh|màu vàng
+短裤|duǎnkù|danh|quần short
+大小|dàxiǎo|danh|kích cỡ
+合适|héshì|tính từ|phù hợp, vừa
+裙子|qúnzi|danh|váy
+更|gèng|phó từ|càng, hơn nữa
+决定|juédìng|động|quyết định
+西瓜|xīguā|danh|dưa hấu
+新鲜|xīnxiān|tính từ|tươi, mới mẻ
+甜|tián|tính từ|ngọt
+公斤|gōngjīn|lượng từ|ki-lô-gam
+斤|jīn|lượng từ|cân (500 gam)
+极|jí|phó từ|cực kỳ (极了)
+香蕉|xiāngjiāo|danh|chuối
+一共|yígòng|phó từ|tổng cộng
+毛|máo|lượng từ|hào (1/10 tệ)
+冰|bīng|danh|đá, băng
+结婚|jiéhūn|động|kết hôn
+不但|búdàn|liên từ|không những
+而且|érqiě|liên từ|mà còn
+声|shēng|danh|tiếng, âm thanh
+开机|kāijī|động|bật máy, khởi động
+%grammar
+## Câu liên động (2): trợ từ 着|động từ 1 + 着 + (tân ngữ 1) + động từ 2 + (tân ngữ 2)|着 đặt sau động từ thứ nhất trong câu liên động, biểu thị trạng thái hoặc cách thức khi thực hiện hành động thứ hai.
+商场不远，咱们可以走着去。|Trung tâm thương mại không xa, chúng ta có thể đi bộ tới.
+这几天我们在新家坐着看电视。|Mấy hôm nay chúng tôi ngồi xem tivi ở nhà mới.
+他站着听老师讲课。|Anh ấy đứng nghe thầy giảng bài.
+## So sánh (10): A 不比 B + tính từ|A + 不比 + B + tính từ|Ý là A và B xấp xỉ nhau, nhấn mạnh hai bên gần giống, hoặc dùng để phản bác cách nói của người khác.
+裙子不比短裤贵多少。|Váy không đắt hơn quần short là bao.
+我不比他高多少。|Tôi cũng chẳng cao hơn anh ấy là bao.
+今天不比昨天冷。|Hôm nay không lạnh hơn hôm qua.
+## Bổ ngữ mức độ (3): 极了|tính từ / động từ tâm lý + 极了|Biểu thị tính chất, trạng thái hay cảm nhận đạt mức rất cao: “cực kỳ”.
+您先尝尝这块冰西瓜，甜极了！|Mời chị nếm miếng dưa hấu ướp lạnh này trước, ngọt cực kỳ!
+这个主意好极了！|Ý này hay cực kỳ!
+这条黄裙子漂亮极了！|Chiếc váy vàng này đẹp cực kỳ!
+## Câu phức tăng tiến “不但……，而且……”|不但 + vế 1，而且 + vế 2|Nối hai vế có quan hệ tăng tiến. Nếu hai vế cùng chủ ngữ thì 不但 đặt sau chủ ngữ; nếu khác chủ ngữ thì 不但 đặt ở đầu vế thứ nhất.
+他不但会唱歌，而且会跳舞。|Anh ấy không những biết hát mà còn biết nhảy.
+这个西瓜不但很大，而且很甜。|Quả dưa hấu này không những to mà còn rất ngọt.
+妈妈做的菜不但好吃，而且好看。|Món mẹ nấu không những ngon mà còn đẹp mắt.
+%read
+这件衣服很旧了，别穿了。|Chiếc áo này cũ lắm rồi, đừng mặc nữa.|
+我可以试一下这条裙子吗？|Tôi có thể thử chiếc váy này không?|
+这件衣服大小合适。|Chiếc áo này vừa cỡ.|
+我们决定买一辆新车。|Chúng tôi quyết định mua một chiếc xe mới.|
+苹果一公斤多少钱？|Táo một ký bao nhiêu tiền?|
+这些苹果一共二十元。|Số táo này tổng cộng hai mươi tệ.|
+姐姐和她的男朋友下个月结婚。|Chị gái và bạn trai chị ấy tháng sau kết hôn.|和…结婚: kết hôn với…
+我的电脑太旧了，开机总是很慢。|Máy tính của tôi cũ quá, bật máy lúc nào cũng chậm.|
+
+@h3-08|今天我出院了|Hôm nay tôi xuất viện rồi
+%vocab
+最近|zuìjìn|danh|gần đây, dạo này
+常|cháng|phó từ|thường
+体育馆|tǐyùguǎn|danh|nhà thi đấu, phòng tập thể thao
+习惯|xíguàn|danh|thói quen; quen với
+胖|pàng|tính từ|béo, mập
+健康|jiànkāng|tính từ|khỏe mạnh
+以后|yǐhòu|danh|sau này, sau khi
+羽毛球|yǔmáoqiú|danh|cầu lông
+耳朵|ěrduo|danh|tai
+感冒|gǎnmào|động|cảm, cảm lạnh
+发烧|fāshāo|động|sốt
+低|dī|tính từ|thấp
+关心|guānxīn|động|quan tâm
+注意|zhùyì|động|chú ý
+突然|tūrán|phó từ|đột nhiên
+住院|zhùyuàn|động|nằm viện, nhập viện
+担心|dānxīn|động|lo lắng
+腿|tuǐ|danh|chân
+差不多|chàbuduō|phó từ|xấp xỉ, gần như
+病人|bìngrén|danh|bệnh nhân
+得|děi|năng nguyện|phải, cần
+开心|kāixīn|tính từ|vui vẻ
+出院|chūyuàn|động|xuất viện
+方法|fāngfǎ|danh|phương pháp, cách
+开|kāi|động|mở; kê (đơn thuốc)
+其他|qítā|đại từ|khác, những cái khác
+种|zhǒng|lượng từ|loại, thứ
+心里|xīnlǐ|danh|trong lòng
+%grammar
+## Nghĩa mở rộng của bổ ngữ xu hướng (1): 下去|động từ / tính từ + 下去|Đặt sau động từ hoặc tính từ, biểu thị hành động hay trạng thái đã bắt đầu sẽ còn tiếp tục.
+我今年胖了十多斤，不能再胖下去了。|Năm nay tôi đã béo thêm hơn mười cân, không thể béo thêm nữa.
+她读完了第一个问题，后面的你读下去。|Cô ấy đọc xong câu hỏi đầu, phần sau bạn đọc tiếp đi.
+这几天太热了，如果再热下去就不能出门了。|Mấy hôm nay nóng quá, nếu cứ nóng thế này thì không ra ngoài được.
+## Từ ly hợp (2)|động từ ly hợp: phần 1 + bổ ngữ + phần 2|Từ ly hợp thường không trực tiếp mang tân ngữ. Nếu trong câu có bổ ngữ thì thường đặt xen giữa hai phần của từ ly hợp, ví dụ 游完泳, 睡一觉, 生了三天病.
+昨天游完泳以后，耳朵一直有点儿疼。|Sau khi bơi xong hôm qua, tai tôi cứ đau đau.
+我先回去睡一觉。|Tôi về ngủ một giấc trước đã.
+他生了三天病。|Anh ấy bị ốm ba ngày.
+## Bổ ngữ thời lượng (2)|động từ + thời lượng (+ tân ngữ)|Đặt sau động từ để nói hành động hay trạng thái kéo dài bao lâu. Với động từ không kéo dài, bổ ngữ thời lượng chỉ khoảng thời gian từ khi hành động xảy ra đến lúc nói.
+我的腿疼了几个星期了。|Chân tôi đau mấy tuần rồi.
+我上次来医院已经过去差不多两年了。|Lần trước tôi đến bệnh viện đã gần hai năm rồi.
+他来中国五年了。|Anh ấy đến Trung Quốc năm năm rồi.
+## Mẫu “以前/以后/前/后”|thời gian / sự việc + 以前(前) ; thời gian / sự việc + 以后(后)|以前 hoặc 前 chỉ trước một thời điểm hay sự việc; 以后 hoặc 后 chỉ sau một thời điểm hay sự việc.
+下课以后，我们一起去体育馆。|Sau khi tan học, chúng ta cùng đến nhà thi đấu.
+出院前，医生给我开了几种药。|Trước khi xuất viện, bác sĩ kê cho tôi mấy loại thuốc.
+请两点以前到学校。|Xin hãy đến trường trước hai giờ.
+%read
+我最近在上海，不在北京。|Gần đây tôi ở Thượng Hải, không ở Bắc Kinh.|
+早上起床喝杯水，是个好习惯。|Sáng dậy uống một cốc nước là thói quen tốt.|
+爷爷九十岁了，身体还很健康。|Ông đã chín mươi tuổi, sức khỏe vẫn rất tốt.|
+他这几天感冒了，没有去上课。|Mấy hôm nay anh ấy bị cảm nên không đi học.|
+你不接电话，我很担心你。|Bạn không nghe điện thoại, tôi rất lo cho bạn.|
+明天要上课，我得早点儿睡觉。|Ngày mai phải đi học, tôi phải ngủ sớm.|得 đọc děi: phải.
+医生给我开了一些感冒药。|Bác sĩ kê cho tôi một ít thuốc cảm.|开药: kê đơn thuốc.
+他病好了，今天出院了。|Bệnh anh ấy khỏi rồi, hôm nay xuất viện.|
+
+@h3-09|打不好没关系|Chơi không giỏi cũng không sao
+%vocab
+校园|xiàoyuán|danh|khuôn viên trường
+卡|kǎ|danh|thẻ
+球场|qiúchǎng|danh|sân bóng
+为了|wèile|giới từ|để, vì
+运动会|yùndònghuì|danh|đại hội thể thao
+男生|nánshēng|danh|nam sinh
+练|liàn|động|luyện, tập
+参加|cānjiā|động|tham gia
+网球|wǎngqiú|danh|quần vợt, tennis
+比赛|bǐsài|danh|cuộc thi đấu, trận đấu
+练习|liànxí|động|luyện tập
+好多|hǎoduō|số lượng|rất nhiều
+几乎|jīhū|phó từ|hầu như, gần như
+只是|zhǐshì|phó từ|chỉ là, chỉ vì
+啤酒|píjiǔ|danh|bia
+回|huí|lượng từ|việc, lần (怎么回事)
+紧张|jǐnzhāng|tính từ|căng thẳng, hồi hộp
+主要|zhǔyào|tính từ|chủ yếu
+受到|shòudào|động|nhận được, chịu
+影响|yǐngxiǎng|động|ảnh hưởng
+得分|défēn|động|ghi điểm, đạt điểm
+体育|tǐyù|danh|thể thao, thể dục
+奥运会|Àoyùnhuì|danh|Thế vận hội Olympic
+成绩|chéngjì|danh|thành tích, kết quả
+运动员|yùndòngyuán|danh|vận động viên
+世界|shìjiè|danh|thế giới
+得到|dédào|động|đạt được, nhận được
+%grammar
+## Câu phức mục đích “为了……，……”|为了 + mục đích，hành động|Vế sau 为了 nêu mục đích, vế còn lại nêu hành động đã làm để đạt mục đích đó.
+为了准备运动会，你们几个男生每天都练球。|Để chuẩn bị cho đại hội thể thao, mấy bạn nam các cậu ngày nào cũng luyện bóng.
+为了考上好大学，我一定好好学习。|Để thi đỗ đại học tốt, tôi nhất định học thật chăm.
+大家打球只是为了锻炼身体。|Mọi người chơi bóng chỉ để rèn luyện sức khỏe.
+## Bổ ngữ khả năng|động từ + 得 / 不 + bổ ngữ kết quả hoặc xu hướng|Chèn 得 hoặc 不 giữa động từ và bổ ngữ kết quả, xu hướng để nói điều kiện có cho phép đạt được kết quả đó hay không. Khẳng định: V + 得 + bổ ngữ; phủ định: V + 不 + bổ ngữ.
+打不好没关系。|Chơi không giỏi cũng không sao.
+这本书你看得懂看不懂？|Quyển sách này bạn đọc có hiểu không?
+你只有一个星期的时间，学得会游泳吗？|Bạn chỉ có một tuần, học có biết bơi được không?
+## Mẫu “越A越B”|越 + A + 越 + B|A và B có thể là cụm động từ hoặc cụm tính từ; B thay đổi theo mức độ của A: “càng… càng…”.
+越看越着急。|Càng xem càng sốt ruột.
+雨越下越大。|Mưa càng rơi càng to.
+他越说越高兴。|Anh ấy càng nói càng vui.
+%read
+我们学校每年秋天开运动会。|Trường chúng tôi mỗi mùa thu đều tổ chức đại hội thể thao.|
+你要参加明天的考试吗？|Bạn có tham gia kỳ thi ngày mai không?|
+她参加了学校的唱歌比赛。|Cô ấy đã tham gia cuộc thi hát của trường.|
+下周就要比赛了，我每天都在练习。|Tuần sau sắp thi đấu rồi, ngày nào tôi cũng luyện tập.|
+这儿很安静，几乎没有人说话。|Ở đây rất yên tĩnh, hầu như không có ai nói chuyện.|
+比赛快开始了，运动员们都很紧张。|Trận đấu sắp bắt đầu, các vận động viên đều rất hồi hộp.|
+他在比赛中得到了第一名。|Anh ấy đạt hạng nhất trong cuộc thi.|
+我的中文考试得分很高。|Điểm thi tiếng Trung của tôi rất cao.|

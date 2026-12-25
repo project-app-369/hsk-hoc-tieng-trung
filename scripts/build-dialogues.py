@@ -47,7 +47,7 @@ NAMES = {
     '认识': "rènshi", '运动': "yùndòng", '舒服': "shūfu", '便宜': "piányi", '时候': "shíhou", '怎么样': "zěnmeyàng", '什么': "shénme",
     '看看': "kànkan", '试试': "shìshi", '问问': "wènwen", '洗洗': "xǐxi", '想想': "xiǎngxiang", '说说': "shuōshuo", '运动运动': "yùndòng yùndòng",
     '考完': "kǎowán", '为什么': "wèishénme", '哪国人': "nǎ guórén", '回国': "huíguó", '个子': "gèzi", '男孩儿': "nánháir", '女孩儿': "nǚháir", '小孩儿': "xiǎoháir", '女孩子': "nǚháizi", '男孩子': "nánháizi",
-    '东西': "dōngxi", '旅行': "lǚxíng", '咱们': "zánmen", '音乐会': "yīnyuèhuì", '行李箱': "xínglixiāng", '李老师': "Lǐ lǎoshī", '小李': "Xiǎo Lǐ", '一雪姐': "Yīxuě jiě", '王姐': "Wáng jiě", '大兴': "Dàxīng", '星期日': "xīngqīrì", '星期天': "xīngqītiān", '星期六': "xīngqīliù", '先生': "xiānsheng", '一下': "yíxià", '一些': "yìxiē", '一起': "yìqǐ", '一个': "yí ge",
+    '东西': "dōngxi", '旅行': "lǚxíng", '刘长春': "Liú Chángchūn", '羽毛球': "yǔmáoqiú", '老球员': "lǎo qiúyuán", '新球员': "xīn qiúyuán", '球员': "qiúyuán", '冰箱': "bīngxiāng", '咱们': "zánmen", '音乐会': "yīnyuèhuì", '行李箱': "xínglixiāng", '李老师': "Lǐ lǎoshī", '小李': "Xiǎo Lǐ", '一雪姐': "Yīxuě jiě", '王姐': "Wáng jiě", '大兴': "Dàxīng", '星期日': "xīngqīrì", '星期天': "xīngqītiān", '星期六': "xīngqīliù", '先生': "xiānsheng", '一下': "yíxià", '一些': "yìxiē", '一起': "yìqǐ", '一个': "yí ge",
 }
 for zh, py in NAMES.items():
     WORDS[zh] = py
@@ -125,6 +125,13 @@ def convert(text):
     i, n = 0, len(out)
     while i < n:
         c = out[i][0]
+        if c.isdigit():
+            j = i
+            while j < n and out[j][0].isdigit():
+                j += 1
+            res.append(('w', text[i:j]))
+            i = j
+            continue
         if not HAN(c):
             res.append(('p', PUNCT.get(c, c)))
             i += 1
