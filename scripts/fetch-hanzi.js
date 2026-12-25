@@ -7,6 +7,7 @@ const path = require('path');
 
 const root = path.join(__dirname, '..');
 const CDN = 'https://cdn.jsdelivr.net';
+const RAW = 'https://raw.githubusercontent.com'; // dùng GitHub raw khi CDN bị chặn
 const chars = [...new Set(fs.readFileSync(path.join(root, 'data/_chars.txt'), 'utf8'))];
 
 async function getText(url) {
@@ -29,17 +30,22 @@ async function pool(items, size, fn) {
 
 (async () => {
   // 1) Thư viện hanzi-writer (lưu local để chạy offline)
-  const lib = await getText(`${CDN}/npm/hanzi-writer@3.7.2/dist/hanzi-writer.min.js`);
-  fs.mkdirSync(path.join(root, 'js/vendor'), { recursive: true });
-  fs.writeFileSync(path.join(root, 'js/vendor/hanzi-writer.min.js'), lib, 'utf8');
-  console.log('hanzi-writer.min.js', lib.length, 'bytes');
+  const libPath = path.join(root, 'js/vendor/hanzi-writer.min.js');
+  if (!fs.existsSync(libPath)) {
+    const lib = await getText(`${CDN}/npm/hanzi-writer@3.7.2/dist/hanzi-writer.min.js`);
+    fs.mkdirSync(path.join(root, 'js/vendor'), { recursive: true });
+    fs.writeFileSync(libPath, lib, 'utf8');
+    console.log('hanzi-writer.min.js', lib.length, 'bytes');
+  }
 
   // 2) Dữ liệu nét chữ từng chữ
-  const strokes = {};
+  // Chỉ tải các chữ còn thiếu, giữ nguyên dữ liệu đã có
+  const strokesFile = path.join(root, 'data/hanzi-strokes.json');
+  const strokes = fs.existsSync(strokesFile) ? JSON.parse(fs.readFileSync(strokesFile, 'utf8')) : {};
   const fail = [];
-  await pool(chars, 12, async (ch) => {
+  await pool(chars.filter((c) => !strokes[c]), 12, async (ch) => {
     try {
-      const j = JSON.parse(await getText(`${CDN}/npm/hanzi-writer-data@2.0.1/${encodeURIComponent(ch)}.json`));
+      const j = JSON.parse(await getText(`${RAW}/chanind/hanzi-writer-data/master/data/${encodeURIComponent(ch)}.json`));
       strokes[ch] = { strokes: j.strokes, medians: j.medians, radStrokes: j.radStrokes || [] };
     } catch (e) { fail.push(ch); }
   });
@@ -47,7 +53,7 @@ async function pool(items, size, fn) {
   console.log('strokes:', Object.keys(strokes).length, '/', chars.length, '| thiếu:', fail.join(''));
 
   // 3) Từ điển Make Me a Hanzi (bộ thủ, loại chữ, phân tích)
-  const dictText = await getText(`${CDN}/gh/skishore/makemeahanzi@master/dictionary.txt`);
+  const dictText = await getText(`${RAW}/skishore/makemeahanzi/master/dictionary.txt`);
   const dict = new Map();
   for (const line of dictText.split('\n')) {
     if (!line.trim()) continue;

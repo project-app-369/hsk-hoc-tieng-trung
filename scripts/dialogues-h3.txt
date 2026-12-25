@@ -1,0 +1,124 @@
+# Nguồn hội thoại HSK 3.0 (trích từ mục 课文/Bài khóa trong slide, đã sửa lỗi gõ). Định dạng như dialogues-h1.txt: người nói|câu Hán|nghĩa.
+
+@h3-01
+# Bài khóa 1 · Nhìn ảnh nhận nhầm người
+刘明|这是杨同乐吗？他怎么跟白家月在一起？|Đây là Dương Đồng Nhạc à? Sao anh ấy lại ở cùng Bạch Gia Nguyệt?
+王一雪|他不是杨同乐，他叫李文，是白家月的好朋友。|Anh ấy không phải Đồng Nhạc, anh ấy tên Lý Văn, là bạn thân của Gia Nguyệt.
+刘明|我还以为是同乐呢，他们看上去有点儿像。|Anh còn tưởng là Đồng Nhạc, trông hai người hơi giống nhau.
+王一雪|是长得有点儿像，但是他比同乐高，身高有一点八。|Đúng là hơi giống, nhưng cậu ấy cao hơn Đồng Nhạc, cao một mét tám.
+刘明|看起来他比同乐瘦一点儿。|Trông cậu ấy gầy hơn Đồng Nhạc một chút.
+王一雪|下个星期家月和李文要来北京，我去机场接他们。|Tuần sau Gia Nguyệt và Lý Văn sẽ đến Bắc Kinh, em ra sân bay đón họ.
+刘明|他们哪天到北京？我跟你一起去机场接他们吧。|Hôm nào họ đến Bắc Kinh? Anh cùng em ra sân bay đón họ nhé.
+# Bài khóa 2 · Hành lý chưa ra
+白家月|我的行李怎么还没出来？是不是丢了？|Sao hành lý của mình vẫn chưa ra? Có phải bị mất rồi không?
+李文|你的行李箱是怎么样的？|Vali của bạn trông thế nào?
+白家月|是一个黑色的箱子，上面写着我的名字和电话号码。|Là một chiếc vali màu đen, trên đó có viết tên và số điện thoại của mình.
+李文|我好像在哪儿看到过这个箱子，是不是有人拿错了？|Hình như tôi đã thấy chiếc vali này ở đâu đó, có phải ai đó cầm nhầm rồi không?
+白家月|我们快找谁问一下吧，箱子里有不少重要的东西。|Chúng ta mau tìm ai đó hỏi đi, trong vali có không ít đồ quan trọng.
+李文|别着急，我们拿着护照和机票，去服务台问问吧。|Đừng vội, chúng ta cầm hộ chiếu và vé máy bay ra quầy dịch vụ hỏi thử nhé.
+# Bài khóa 3 · Chờ ở sảnh đến
+刘明|飞机早就到了，你看见白家月他们了吗？|Máy bay đến từ lâu rồi, em có thấy nhóm Gia Nguyệt không?
+王一雪|没有，他们应该快出来了。|Chưa, chắc họ sắp ra rồi.
+刘明|我们站到中间去吧，这样他们好找一些。|Chúng ta đứng ra giữa đi, như vậy họ dễ tìm hơn.
+王一雪|你看那个高个子的人是李文吗？|Anh xem người cao kia có phải Lý Văn không?
+刘明|你说的是哪个？那个穿黑衣服的短头发的年轻人？|Em nói người nào? Chàng trai tóc ngắn mặc áo đen đó à?
+王一雪|对，那个人就是李文！你看，家月在他后面呢。|Đúng, người đó chính là Lý Văn! Anh xem, Gia Nguyệt đang ở sau cậu ấy kìa.
+# Bài khóa 4 · Nhật ký của Lý Văn
+课文|昨天我到北京了。|Hôm qua tôi đã đến Bắc Kinh.
+课文|虽然路上花了十几个小时，但是跟家月坐在一起，我觉得时间过得很快。|Tuy trên đường mất hơn chục tiếng, nhưng được ngồi cạnh Gia Nguyệt nên tôi thấy thời gian trôi rất nhanh.
+课文|到机场的时候，家月发现行李箱不见了，我带她去服务台，帮助她找到了行李箱。|Khi tới sân bay, Gia Nguyệt phát hiện vali biến mất, tôi dẫn cô ấy ra quầy dịch vụ và giúp cô ấy tìm lại được vali.
+课文|走出机场的时候，已经八点多了，我们一出来就看见了王老师的姐姐，她看起来比照片上年轻。|Lúc ra khỏi sân bay đã hơn tám giờ, vừa bước ra chúng tôi đã thấy chị của thầy Vương, trông chị trẻ hơn trong ảnh.
+课文|晚上，一雪姐带我们去吃了一家很好吃的中国菜。|Buổi tối, chị Nhất Tuyết dẫn chúng tôi đi ăn một quán món Trung Hoa rất ngon.
+
+@h3-02
+# Bài khóa 1 · Gọi món
+王一雪|家月，李文，你们看看菜单，想吃点儿什么？|Gia Nguyệt, Lý Văn, hai em xem thực đơn đi, muốn ăn gì?
+李文|谢谢一雪姐，我都可以，你们点吧。|Cảm ơn chị Nhất Tuyết, em gì cũng được, mọi người cứ gọi đi.
+白家月|飞了这么远，现在还真是又饿又渴。|Bay xa như vậy, giờ đúng là vừa đói vừa khát.
+王一雪|那多点点儿吧，别客气。你们喝什么饮料？|Vậy gọi nhiều một chút, đừng khách sáo. Các em uống đồ uống gì?
+白家月|好久没喝中国茶，也好久没吃饺子了。我想喝绿茶，吃饺子可以吗？|Lâu rồi em chưa uống trà Trung Quốc, cũng lâu rồi chưa ăn sủi cảo. Em muốn uống trà xanh, ăn sủi cảo được không ạ?
+王一雪|没问题。你们看看还想吃什么。|Không vấn đề gì. Các em xem còn muốn ăn gì nữa.
+# Bài khóa 2 · Nhà hàng phục vụ nhiệt tình
+王一雪|服务员，再给我们拿一双筷子，一个勺子和一个碗。|Phục vụ ơi, lấy thêm cho chúng tôi một đôi đũa, một cái thìa và một cái bát.
+服务员|好的，请等一下，我马上去拿。|Vâng, xin chờ một chút, tôi đi lấy ngay.
+王一雪|这家饭店的服务很热情，菜也都做得很好吃。你们尝尝，看喜不喜欢这些菜。|Nhà hàng này phục vụ rất nhiệt tình, món cũng nấu rất ngon. Các em nếm thử xem có thích những món này không.
+白家月|哪个菜都好吃。你点的这些菜真不错。|Món nào cũng ngon. Những món chị gọi thật tuyệt.
+王一雪|这里的饭菜又便宜又好吃，我们经常来，服务员都记住我们爱吃的菜了。|Đồ ăn ở đây vừa rẻ vừa ngon, chúng tôi hay đến, nhân viên đều nhớ món chúng tôi thích rồi.
+服务员|王姐，您经常来吃饭，今天送您一些水果，请慢用。|Chị Vương, chị hay đến ăn, hôm nay tặng chị chút trái cây, mời chị dùng từ từ.
+# Bài khóa 3 · Gọi đồ ăn giao tận nơi
+白家月|这个鸡肉饭太好吃了，我要再来吃一次。|Món cơm gà này ngon quá, em nhất định sẽ đến ăn thêm lần nữa.
+李文|你可以拿走这张菜单，看看下次还吃点儿什么。|Bạn có thể mang tờ thực đơn này đi, xem lần sau ăn thêm món gì.
+王一雪|不用拿菜单，在手机上就能看到，也可以选好了让他们给你送。|Không cần mang thực đơn, xem được trên điện thoại, cũng có thể chọn xong rồi để họ giao đến cho em.
+李文|他们家还能送外卖？|Quán họ còn giao đồ ăn tận nơi được sao?
+王一雪|对，现在很多饭馆都能送外卖，想吃什么就点什么。|Đúng, bây giờ nhiều nhà hàng đều giao đồ ăn, muốn ăn gì thì gọi món đó.
+李文|那真是太方便了。|Vậy thì tiện quá.
+# Bài khóa 4 · Món ăn của mẹ
+课文|这些年在国外，我很少自己做饭。|Mấy năm ở nước ngoài, tôi rất ít tự nấu ăn.
+课文|早饭我吃一个面包，有时候吃一块蛋糕，再喝一杯咖啡。|Bữa sáng tôi ăn một cái bánh mì, đôi khi ăn một miếng bánh ngọt, rồi uống một ly cà phê.
+课文|午饭和晚饭也都在外面吃。|Bữa trưa và bữa tối cũng đều ăn ngoài.
+课文|快要考试的时候又忙又累，没时间出去吃饭，家里又什么吃的都没有，我可能好几天只吃方便面。|Lúc sắp thi vừa bận vừa mệt, không có thời gian ra ngoài ăn, trong nhà lại chẳng có gì ăn, có khi mấy ngày liền tôi chỉ ăn mì gói.
+课文|现在回到中国了，每天能吃到妈妈做的饭，我真是太高兴了！|Bây giờ về Trung Quốc rồi, mỗi ngày đều được ăn cơm mẹ nấu, tôi thật sự rất vui!
+课文|有时候妈妈只做几个简单的菜，我也非常爱吃，因为什么都没有妈妈做的饭好吃。|Có khi mẹ chỉ nấu vài món đơn giản, tôi cũng rất thích, vì chẳng có gì ngon bằng cơm mẹ nấu.
+
+@h3-04
+# Bài khóa 1 · Chọn nơi đi nghỉ
+杨同乐|这个假期咱们去哪儿玩玩吧。|Kỳ nghỉ này chúng ta đi đâu chơi đi.
+王一飞|好啊，你想去哪儿，咱们就去哪儿。|Được thôi, bạn muốn đi đâu thì chúng ta đi đó.
+杨同乐|你喜欢海，找个海边住几天，怎么样？|Bạn thích biển, tìm một nơi ven biển ở vài ngày, thế nào?
+王一飞|现在去海边有点儿冷。|Bây giờ ra biển hơi lạnh.
+杨同乐|那去草原吧？草原一点儿也不冷。|Vậy đi thảo nguyên nhé? Thảo nguyên chẳng lạnh chút nào.
+王一飞|这个主意好！我好久没骑马了。|Ý này hay đấy! Lâu rồi tôi chưa cưỡi ngựa.
+杨同乐|对，在草原上骑马，吃羊肉，看月亮，一定很有意思。|Đúng, cưỡi ngựa trên thảo nguyên, ăn thịt cừu, ngắm trăng, chắc chắn rất thú vị.
+# Bài khóa 2 · Chuẩn bị cho chuyến đi
+杨同乐|出去玩的机票买好了吗？|Vé máy bay đi chơi đã mua xong chưa?
+王一飞|买好了。星期六上午十点一刻起飞。|Mua xong rồi. Sáng thứ Bảy mười giờ mười lăm cất cánh.
+杨同乐|宾馆也选好了吗？|Khách sạn cũng chọn xong rồi à?
+王一飞|是的，这家宾馆很特别，跟别的都不一样，一出门就能看见牛和羊。|Ừ, khách sạn này rất đặc biệt, không giống chỗ nào khác, vừa bước ra cửa là thấy bò và cừu.
+杨同乐|太好了，你看看要带什么东西？|Tuyệt quá, bạn xem cần mang những gì?
+王一飞|我们不用带太多东西，别忘了拿上新买的相机。|Chúng ta không cần mang nhiều đồ, đừng quên mang theo chiếc máy ảnh mới mua.
+杨同乐|一定不会忘带的。我现在就去准备行李。|Chắc chắn sẽ không quên. Giờ tôi đi chuẩn bị hành lý đây.
+# Bài khóa 3 · Tài xế đón ở sân bay
+司机|欢迎你们！我是你们的司机，我姓李，叫我小李就可以。|Chào mừng hai bạn! Tôi là tài xế của hai bạn, tôi họ Lý, gọi tôi là Tiểu Lý là được.
+杨同乐|您好！不好意思，飞机晚点了，让您久等了！|Chào anh! Xin lỗi, máy bay bị trễ nên để anh phải chờ lâu!
+司机|没关系。除了这个行李箱以外，还有别的东西吗？|Không sao. Ngoài chiếc vali này ra còn có đồ gì khác không?
+杨同乐|还有一个包，我自己拿就可以。|Còn một chiếc túi, tôi tự cầm được.
+司机|车在一层，请跟我来。|Xe ở tầng một, mời đi theo tôi.
+杨同乐|我们住的宾馆离机场远吗？|Khách sạn chúng tôi ở có xa sân bay không?
+司机|不远，三十分钟就能到。两位到了可以先休息休息，晚饭的时候我叫你们。|Không xa, ba mươi phút là tới. Hai vị đến nơi có thể nghỉ ngơi trước, lúc ăn tối tôi sẽ gọi.
+# Bài khóa 4 · Ngày đầu đi du lịch
+课文|今天是我们旅游的第一天。|Hôm nay là ngày đầu tiên chúng tôi đi du lịch.
+课文|我们很早就起床去机场了，没想到飞机晚点了。|Chúng tôi dậy rất sớm ra sân bay, không ngờ máy bay bị trễ.
+课文|我们到的时候，天已经黑了，但是司机小李一直在机场等我们，一点儿也没着急。|Khi chúng tôi đến, trời đã tối, nhưng tài xế Tiểu Lý vẫn luôn đợi ở sân bay, chẳng hề sốt ruột chút nào.
+课文|他特别热情，路上给我们介绍了很多东西，还准备了水果。|Anh ấy đặc biệt nhiệt tình, trên đường giới thiệu cho chúng tôi nhiều điều, còn chuẩn bị cả trái cây.
+课文|宾馆的房间跟我想的一样漂亮，又大又干净，我非常满意。|Phòng khách sạn đẹp đúng như tôi nghĩ, vừa rộng vừa sạch, tôi vô cùng hài lòng.
+
+@h3-05
+# Bài khóa 1 · Rủ nhau đi leo núi
+白家月|这个星期总是阴天，今天终于晴了。|Tuần này trời cứ âm u, hôm nay cuối cùng cũng nắng.
+李文|现在天气好得很！我们去爬山怎么样？|Bây giờ thời tiết đẹp lắm! Chúng ta đi leo núi nhé?
+白家月|好啊！又能锻炼身体，又能照好看的照片。|Được đấy! Vừa rèn luyện sức khỏe, vừa chụp được ảnh đẹp.
+李文|那我带点儿水和吃的，咱们现在就去？|Vậy tôi mang ít nước và đồ ăn, chúng ta đi ngay bây giờ nhé?
+白家月|我回去穿上运动鞋，拿上大衣。要不要叫一雪姐一起去？|Mình về mang giày thể thao, lấy áo khoác. Có nên rủ chị Nhất Tuyết đi cùng không?
+李文|好主意。给她打个电话吧。|Ý hay đấy. Gọi điện cho chị ấy đi.
+# Bài khóa 2 · Xem ảnh
+白家月|这些照片是谁给您照的？张张都非常好看。|Những bức ảnh này ai chụp cho chị vậy? Tấm nào cũng rất đẹp.
+王一雪|一飞。她对拍照一直很感兴趣，经常给我照相。|Nhất Phi. Em ấy luôn rất hứng thú với chụp ảnh, thường chụp cho chị.
+白家月|我喜欢您大笑的这张，看起来很漂亮。|Em thích tấm chị cười lớn này, trông rất đẹp.
+王一雪|我觉得这张有点儿难看，那时候我不知道她在给我照相。|Chị thấy tấm này hơi xấu, lúc đó chị không biết em ấy đang chụp ảnh cho mình.
+白家月|这样的照片才好看。我也喜欢拍照，爬山的时候我给您照几张照片吧。|Ảnh như thế này mới đẹp. Em cũng thích chụp ảnh, lúc leo núi em chụp cho chị vài tấm nhé.
+王一雪|好，我可以比较一下你们两个谁的水平高。|Được, chị có thể so sánh xem hai đứa ai chụp giỏi hơn.
+# Bài khóa 3 · Chụp ảnh trên núi
+王一雪|家月，这里挺好看的，咱们在这里拍照吧。|Gia Nguyệt, chỗ này khá đẹp, chúng ta chụp ảnh ở đây nhé.
+白家月|这边没有太阳，咱们去那边吧。|Bên này không có nắng, chúng ta sang bên kia đi.
+王一雪|好。你觉得我站在这些树中间怎么样？|Được. Em thấy chị đứng giữa những cái cây này thế nào?
+白家月|挺好的。等一下，后边走过去两个人。|Rất đẹp. Chờ một chút, phía sau có hai người đi qua.
+王一雪|我准备好了，你照的时候告诉我。|Chị sẵn sàng rồi, lúc em chụp thì báo cho chị.
+白家月|你不用看着我，想干什么都可以。|Chị không cần nhìn em, muốn làm gì cũng được.
+王一雪|树上飞来了几只鸟。我就看它们吧。|Có mấy con chim bay đến trên cây. Vậy chị nhìn chúng nhé.
+白家月|啊，手机没电了。|Ôi, điện thoại hết pin rồi.
+# Bài khóa 4 · Thư gửi Gia Nguyệt
+课文|家月，我收到了你的那封邮件，也看到了你给我照的照片，张张都很漂亮。|Gia Nguyệt, chị đã nhận được email của em, cũng xem ảnh em chụp cho chị, tấm nào cũng rất đẹp.
+课文|我已经告诉了一飞，你的拍照水平比她高，她难过得很，哈哈。|Chị đã nói với Nhất Phi rằng trình độ chụp ảnh của em cao hơn em ấy, em ấy buồn lắm, haha.
+课文|不知道你对中国的音乐有没有兴趣？|Không biết em có hứng thú với âm nhạc Trung Quốc không?
+课文|我送你一张明天下午音乐会的门票。|Chị tặng em một vé buổi hòa nhạc chiều mai.
+课文|音乐会七点多结束，你听完了音乐会就来我家吃饭，尝尝我做的中国菜。你觉得怎么样？|Hòa nhạc kết thúc sau bảy giờ, nghe xong em đến nhà chị ăn cơm, nếm thử món Trung Quốc chị nấu. Em thấy thế nào?

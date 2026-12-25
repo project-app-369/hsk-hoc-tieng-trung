@@ -84,7 +84,7 @@
       '</div></div>';
     if (lesson) {
       out += '<div class="sh-sec"><h3>Có trong bài</h3><a class="lesson-link" href="#/lesson/' + esc(lesson.id) + '/vocab" data-act="close">' +
-        '<span class="num sm' + (lesson.level === 'PH' ? ' ph' : lesson.level === 'HSK2' ? ' h2' : '') + '">' + esc(H.lessonTag(lesson)) + '</span>' +
+        '<span class="num sm' + (lesson.level === 'PH' ? ' ph' : lesson.level === 'HSK2' ? ' h2' : lesson.level === 'HSK3' ? ' h3' : '') + '">' + esc(H.lessonTag(lesson)) + '</span>' +
         '<span><b>' + esc(H.lessonTitle(lesson)) + '</b><br><span class="muted small">' + esc(lesson.zh) + '</span></span></a></div>';
     }
     const sents = H.allSentences.filter((s) => s.zh.indexOf(top.zh) >= 0)

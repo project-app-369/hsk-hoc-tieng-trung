@@ -1,0 +1,214 @@
+// Nội dung HSK 3.0 do người biên soạn viết lại từ slide giáo trình (không sao chép nguyên văn).
+// Định dạng: @id|tiêu đề Hán|nghĩa  — %vocab: zh|pinyin|loại từ|nghĩa — %grammar: "## tên|công thức|giải thích" rồi các câu "zh|nghĩa" — %read: zh|nghĩa|ghi chú
+
+@h3-01|我们去机场接你们|Chúng tôi ra sân bay đón các bạn
+%vocab
+以为|yǐwéi|động|nghĩ rằng, tưởng rằng
+像|xiàng|động|giống
+长|zhǎng|động|lớn lên, trưởng thành
+身高|shēngāo|danh|chiều cao
+米|mǐ|lượng từ|mét
+瘦|shòu|tính từ|gầy
+接|jiē|động|đón, nhận
+行李|xíngli|danh|hành lý
+丢|diū|động|mất, đánh mất
+箱子|xiāngzi|danh|vali, thùng, hòm
+号码|hàomǎ|danh|số (điện thoại…)
+好像|hǎoxiàng|phó từ|hình như, dường như
+重要|zhòngyào|tính từ|quan trọng
+着急|zháojí|tính từ|sốt ruột, lo lắng
+护照|hùzhào|danh|hộ chiếu
+服务台|fúwùtái|danh|quầy dịch vụ
+应该|yīnggāi|năng nguyện|nên, chắc hẳn
+站|zhàn|động|đứng
+中间|zhōngjiān|danh|ở giữa
+短|duǎn|tính từ|ngắn
+头发|tóufa|danh|tóc
+年轻|niánqīng|tính từ|trẻ
+发现|fāxiàn|động|phát hiện
+不见|bújiàn|động|không thấy, biến mất
+带|dài|động|mang, dẫn theo
+帮助|bāngzhù|động|giúp đỡ
+照片|zhàopiàn|danh|ảnh
+%grammar
+## 看上去 / 看起来|主语 + 看上去 / 看起来 + tính từ hoặc cụm từ|Cố định để nói về vẻ bề ngoài hay trạng thái của người, vật theo cảm nhận: “trông có vẻ…”.
+他们看上去有点儿像。|Trông họ hơi giống nhau.
+这些菜看起来都很好吃。|Những món này trông đều rất ngon.
+那个新来的老师看上去很年轻。|Cô giáo mới đến trông rất trẻ.
+## Đại từ nghi vấn dùng không để hỏi (1)|哪儿 / 什么 / 谁 / 哪 + …|Các đại từ nghi vấn có thể đứng trong câu trần thuật để chỉ nơi chốn, sự vật, người không xác định: “đâu đó”, “cái gì đó”, “ai đó”.
+我好像在哪儿看到过这个箱子。|Hình như tôi đã thấy chiếc vali này ở đâu đó.
+你吃点儿什么再走吧。|Bạn ăn chút gì rồi hãy đi.
+我们哪天一起去踢足球吧。|Hôm nào đó chúng ta cùng đi đá bóng nhé.
+## Nhiều định ngữ liên tiếp|thời gian / nơi chốn + hành động / trạng thái + đặc điểm + 的 + danh từ|Một danh từ trung tâm có thể có nhiều định ngữ. Thứ tự thường là thời gian hoặc nơi chốn, rồi hành động hoặc trạng thái, rồi đặc điểm. Cụm số lượng hoặc chỉ thị + lượng từ có thể đứng trước hay sau định ngữ chỉ hành động, trạng thái.
+李文是那个穿着黑衣服的短头发的年轻人吗？|Lý Văn có phải là chàng trai tóc ngắn mặc áo đen kia không?
+昨天和家月一起看电影的两个人是我的朋友。|Hai người xem phim cùng Gia Nguyệt hôm qua là bạn của tôi.
+我那件新买的白色的衣服在哪儿？|Chiếc áo trắng mới mua của tôi đâu rồi?
+%read
+我以为你不在家。|Tôi tưởng bạn không có nhà.|以为: tưởng rằng (thực tế không phải vậy).
+她长得像她妈妈。|Cô ấy trông giống mẹ.|长得像: trông giống.
+我身高一米七。|Tôi cao một mét bảy.|
+你太瘦了，要多吃点儿。|Bạn gầy quá, nên ăn nhiều lên một chút.|
+我的护照丢了。|Hộ chiếu của tôi bị mất rồi.|
+别着急，我帮你。|Đừng vội, tôi giúp bạn.|
+站在桌子旁边的那个人是小李。|Người đứng cạnh bàn là Tiểu Lý.|
+谢谢你帮助我。|Cảm ơn bạn đã giúp tôi.|
+
+@h3-02|你们想吃什么就点什么|Bạn ăn món gì thì gọi món đó
+%vocab
+菜单|càidān|danh|thực đơn
+又|yòu|phó từ|lại; vừa… vừa…
+饿|è|tính từ|đói
+渴|kě|tính từ|khát
+客气|kèqi|tính từ|khách sáo
+饮料|yǐnliào|danh|đồ uống
+好久|hǎojiǔ|phó từ|lâu rồi
+服务|fúwù|động|phục vụ, dịch vụ
+员|yuán|hậu tố|người làm nghề…, nhân viên
+双|shuāng|lượng từ|đôi
+筷子|kuàizi|danh|đũa
+勺子|sháozi|danh|thìa
+碗|wǎn|danh|bát
+马上|mǎshàng|phó từ|ngay lập tức
+热情|rèqíng|tính từ|nhiệt tình
+尝|cháng|động|nếm, thử
+记|jì|động|nhớ, ghi nhớ
+用|yòng|động|dùng, sử dụng
+鸡|jī|danh|gà
+张|zhāng|lượng từ|tấm, tờ (giấy, bàn…)
+不用|búyòng|phó từ|không cần
+选|xuǎn|động|chọn
+外卖|wàimài|danh|đồ ăn giao tận nơi
+方便|fāngbiàn|tính từ|thuận tiện
+蛋糕|dàngāo|danh|bánh ngọt, bánh kem
+只|zhǐ|phó từ|chỉ
+方便面|fāngbiànmiàn|danh|mì ăn liền
+简单|jiǎndān|tính từ|đơn giản
+%grammar
+## Câu ghép đẳng lập 又……又……|又 + tính từ 1 + 又 + tính từ 2|Dùng trước tính từ để nói một người hay vật đồng thời có hai đặc điểm: “vừa… vừa…”.
+我现在还真是又饿又渴。|Bây giờ tôi đúng là vừa đói vừa khát.
+那个女孩儿又高又漂亮。|Cô gái kia vừa cao vừa xinh.
+这个饭馆的菜又便宜又好吃。|Món ở quán này vừa rẻ vừa ngon.
+## Đại từ nghi vấn chỉ “bất kỳ” (2)|哪(个) / 哪儿 / 什么 / 谁 / 怎么 + … + 都|Các đại từ nghi vấn còn chỉ bất kỳ người, vật, nơi chốn nào. Ví dụ 谁 là bất kỳ ai, 什么 là bất kỳ thứ gì. Trong câu thường có 都 hô ứng.
+哪个菜都好吃。|Món nào cũng ngon.
+这次旅游，我去哪儿都可以。|Chuyến du lịch này tôi đi đâu cũng được.
+我下午有时间，你想什么时候来都没问题。|Chiều nay tôi rảnh, bạn muốn đến lúc nào cũng được.
+## Hai đại từ nghi vấn giống nhau hô ứng (3)|…什么…就…什么 / …哪儿…就…哪儿|Hai đại từ nghi vấn giống nhau đứng trước và sau hô ứng với nhau, cùng chỉ một người, một vật, một cách, một thời điểm hay một nơi. Nếu hai vế khác chủ ngữ thì chủ ngữ thứ hai đặt trước 就.
+想吃什么就点什么。|Muốn ăn gì thì gọi món đó.
+你去哪儿，我就去哪儿。|Bạn đi đâu tôi đi đó.
+%read
+你看一下菜单，想吃点儿什么？|Bạn xem thực đơn đi, muốn ăn gì?|
+我好久没跳舞了。|Lâu rồi tôi chưa nhảy.|好久没…了: lâu rồi không…
+服务员，请再给我一双筷子。|Phục vụ ơi, cho tôi thêm một đôi đũa.|
+这里的人非常热情。|Người ở đây rất nhiệt tình.|
+请你记住这个电话号码。|Bạn hãy nhớ số điện thoại này.|
+我饿了，在手机上点了外卖。|Tôi đói rồi, đã đặt đồ ăn giao tận nơi trên điện thoại.|
+这里有地铁站，非常方便。|Ở đây có ga tàu điện ngầm, rất thuận tiện.|
+这个题看起来很简单。|Câu này trông rất đơn giản.|
+
+@h3-04|这家宾馆跟别的都不一样|Khách sạn này không giống những nơi khác
+%vocab
+假期|jiàqī|danh|kỳ nghỉ
+海|hǎi|danh|biển
+海边|hǎibiān|danh|ven biển, bờ biển
+草原|cǎoyuán|danh|thảo nguyên
+主意|zhǔyi|danh|ý kiến, ý tưởng, cách
+骑|qí|động|cưỡi, đạp (xe)
+马|mǎ|danh|ngựa
+羊|yáng|danh|dê, cừu
+月亮|yuèliang|danh|mặt trăng
+一定|yídìng|phó từ|nhất định
+刻|kè|lượng từ|khắc (15 phút)
+起飞|qǐfēi|động|cất cánh
+宾馆|bīnguǎn|danh|khách sạn
+特别|tèbié|tính từ|đặc biệt
+别的|biéde|đại từ|cái khác, người khác
+一样|yíyàng|tính từ|giống nhau
+牛|niú|danh|bò, trâu
+相机|xiàngjī|danh|máy ảnh
+欢迎|huānyíng|động|hoan nghênh, chào đón
+司机|sījī|danh|tài xế
+晚点|wǎndiǎn|động|trễ giờ
+久|jiǔ|tính từ|lâu
+除了|chúle|giới từ|ngoài… ra, trừ…
+以外|yǐwài|danh|ngoài, bên ngoài
+先|xiān|phó từ|trước, trước tiên
+一直|yìzhí|phó từ|luôn luôn, suốt
+干净|gānjìng|tính từ|sạch sẽ
+满意|mǎnyì|tính từ|hài lòng, vừa ý
+%grammar
+## Mẫu “一……也/都 + 不/没……”|一 + lượng từ + danh từ + 也 / 都 + 不 / 没 + động từ|Biểu thị phủ định hoàn toàn: “không… một… nào”. Đôi khi 一 + lượng từ có thể thay bằng 一点儿. Khi vị ngữ là tính từ dùng 一点儿也/都 + 不/没 + tính từ.
+她一件衣服都不想买。|Cô ấy không muốn mua một món đồ nào.
+我一个中国电影也没看过。|Tôi chưa xem một bộ phim Trung Quốc nào.
+草原一点儿也不冷。|Thảo nguyên không lạnh chút nào.
+他们一点儿也没着急。|Họ không hề sốt ruột chút nào.
+## So sánh (9): A 跟 B 一样|A + 跟 + B + 一样 (+ tính từ)|Biểu thị A và B giống nhau. Sau 一样 có thể thêm tính từ để nói rõ phương diện so sánh. Phủ định đặt 不 trước 一样.
+这家宾馆跟别的都不一样。|Khách sạn này không giống những nơi khác.
+他买的新手机跟我的一样。|Điện thoại mới anh ấy mua giống của tôi.
+这个房间跟那个房间一样大。|Phòng này to bằng phòng kia.
+## Mẫu “除了……(以外)，……都/还/也……”|除了 + A (+ 以外)，…… 都 / 还 / 也 ……|Có hai nghĩa: loại A ra, còn lại đều như nhau (都); hoặc ngoài A ra còn thêm cái khác (还/也). 以外 có thể lược bỏ.
+除了我以外，大家都在玩手机。|Ngoài tôi ra, mọi người đều đang chơi điện thoại.
+除了这个汉字，别的汉字我都会写。|Trừ chữ Hán này, các chữ khác tôi đều viết được.
+除了这个行李箱以外，还有别的东西吗？|Ngoài chiếc vali này ra còn có đồ gì khác không?
+除了唱歌以外，他也喜欢跳舞。|Ngoài hát ra, anh ấy cũng thích nhảy.
+%read
+这个假期我想去旅行。|Kỳ nghỉ này tôi muốn đi du lịch.|
+我喜欢去海边玩。|Tôi thích ra biển chơi.|
+你别着急，我来帮你出个主意。|Bạn đừng vội, để tôi nghĩ cách giúp bạn.|出主意: nghĩ ra cách, góp ý.
+明天我一定来帮你搬家。|Ngày mai tôi nhất định đến giúp bạn chuyển nhà.|
+飞机还有半个小时就要起飞了。|Máy bay còn nửa tiếng nữa là cất cánh.|
+我们认识很久了。|Chúng tôi quen nhau lâu rồi.|
+我对这次旅行很满意。|Tôi rất hài lòng với chuyến đi lần này.|
+这件衣服洗得很干净。|Chiếc áo này giặt rất sạch.|
+
+@h3-05|这样的照片才好看|Ảnh như thế này mới đẹp
+%vocab
+总是|zǒngshì|phó từ|luôn luôn
+终于|zhōngyú|phó từ|cuối cùng
+爬|pá|động|leo, trèo, bò
+山|shān|danh|núi
+锻炼|duànliàn|động|rèn luyện, tập thể dục
+照相|zhàoxiàng|động|chụp ảnh
+鞋|xié|danh|giày
+大衣|dàyī|danh|áo khoác dài
+照|zhào|động|chụp, chiếu
+拍照|pāizhào|động|chụp ảnh
+感兴趣|gǎn xìngqù|cụm|hứng thú với
+难看|nánkàn|tính từ|xấu, khó coi
+比较|bǐjiào|động|so sánh
+水平|shuǐpíng|danh|trình độ
+太阳|tàiyáng|danh|mặt trời
+树|shù|danh|cây
+干|gàn|động|làm
+电|diàn|danh|điện
+收到|shōudào|động|nhận được
+封|fēng|lượng từ|lá (thư), bức (email)
+邮件|yóujiàn|danh|email, thư điện tử
+难过|nánguò|tính từ|buồn, khó chịu
+哈哈|hāhā|thán|haha (tiếng cười)
+音乐|yīnyuè|danh|âm nhạc
+兴趣|xìngqù|danh|hứng thú, sở thích
+会|huì|danh|buổi họp, hội (音乐会 = buổi hòa nhạc)
+结束|jiéshù|động|kết thúc
+%grammar
+## Bổ ngữ mức độ (2): 得很|tính từ + 得很|Đặt sau tính từ để chỉ mức độ cao, thường dùng trong khẩu ngữ: “rất, lắm”.
+现在天气好得很。|Bây giờ thời tiết đẹp lắm.
+房间里面热得很。|Trong phòng nóng lắm.
+我觉得爬山累得很。|Tôi thấy leo núi mệt lắm.
+## Lặp lượng từ|lượng từ lặp + 都 + …|Nhiều lượng từ có thể lặp lại để nhấn mạnh mỗi cá thể trong phạm vi đều có đặc điểm nào đó, phía sau thường có 都. Ví dụ 张张 = mỗi tấm, 个个 = mỗi cái, 天天 = mỗi ngày.
+这些照片张张都非常好看。|Những bức ảnh này tấm nào cũng rất đẹp.
+这些苹果个个都很大。|Những quả táo này quả nào cũng to.
+我想出去拍照，但是天天下雨。|Tôi muốn ra ngoài chụp ảnh, nhưng ngày nào cũng mưa.
+## Câu tồn hiện (3): xuất hiện, biến mất|nơi chốn + động từ + bổ ngữ xu hướng / kết quả + (了) + số lượng + người / vật|Miêu tả người hay sự vật xuất hiện hoặc biến mất ở một nơi nào đó.
+树上飞来了几只鸟。|Trên cây có mấy con chim bay đến.
+后边走过去两个人。|Phía sau có hai người đi qua.
+## Câu rút gọn “……了……就……”|động từ 1 + 了 (…) + 就 + động từ 2|Hai hành động nối tiếp nhau: làm xong việc trước thì làm ngay việc sau.
+你听完了音乐会就来我家吃饭。|Nghe xong hòa nhạc thì đến nhà tôi ăn cơm.
+我下了课就去吃饭。|Tan học là tôi đi ăn ngay.
+%read
+他总是很早来上课。|Anh ấy luôn đến lớp rất sớm.|
+他的病终于好了。|Bệnh của anh ấy cuối cùng cũng khỏi.|
+我们周末一起去爬山吧！|Cuối tuần chúng ta cùng đi leo núi nhé!|
+多锻炼才会有一个好的身体。|Rèn luyện nhiều mới có sức khỏe tốt.|
+我对中国电影非常感兴趣。|Tôi rất hứng thú với phim Trung Quốc.|对…感兴趣: hứng thú với…
+我收到老师的邮件了。|Tôi đã nhận được email của thầy.|
+比赛八点开始，十点结束。|Trận đấu bắt đầu lúc tám giờ, kết thúc lúc mười giờ.|

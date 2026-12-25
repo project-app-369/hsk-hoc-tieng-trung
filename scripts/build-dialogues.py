@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 js = r"""
 const fs=require('fs'),vm=require('vm'),path=require('path');
 const w={LESSONS:[]};vm.createContext(w);w.window=w;
-for(const f of ['data-ph','data-hsk1a','data-hsk1b','data-hsk2','data-hsk2b','data-hsk2c','data-hsk2d','data-extra'])
+for(const f of ['data-ph','data-hsk1a','data-hsk1b','data-hsk2','data-hsk2b','data-hsk2c','data-hsk2d','data-hsk3a','data-hsk3b','data-hsk3c','data-extra'])
   vm.runInContext(fs.readFileSync(path.join(process.argv[1],'js',f+'.js'),'utf8'),w);
 const out={};
 for(const l of w.LESSONS)for(const v of l.vocab||[])out[v[0]]=v[1];
@@ -47,7 +47,7 @@ NAMES = {
     '认识': "rènshi", '运动': "yùndòng", '舒服': "shūfu", '便宜': "piányi", '时候': "shíhou", '怎么样': "zěnmeyàng", '什么': "shénme",
     '看看': "kànkan", '试试': "shìshi", '问问': "wènwen", '洗洗': "xǐxi", '想想': "xiǎngxiang", '说说': "shuōshuo", '运动运动': "yùndòng yùndòng",
     '考完': "kǎowán", '为什么': "wèishénme", '哪国人': "nǎ guórén", '回国': "huíguó", '个子': "gèzi", '男孩儿': "nánháir", '女孩儿': "nǚháir", '小孩儿': "xiǎoháir", '女孩子': "nǚháizi", '男孩子': "nánháizi",
-    '东西': "dōngxi", '星期日': "xīngqīrì", '星期天': "xīngqītiān", '星期六': "xīngqīliù", '先生': "xiānsheng", '一下': "yíxià", '一些': "yìxiē", '一起': "yìqǐ", '一个': "yí ge",
+    '东西': "dōngxi", '旅行': "lǚxíng", '咱们': "zánmen", '音乐会': "yīnyuèhuì", '行李箱': "xínglixiāng", '李老师': "Lǐ lǎoshī", '小李': "Xiǎo Lǐ", '一雪姐': "Yīxuě jiě", '王姐': "Wáng jiě", '大兴': "Dàxīng", '星期日': "xīngqīrì", '星期天': "xīngqītiān", '星期六': "xīngqīliù", '先生': "xiānsheng", '一下': "yíxià", '一些': "yìxiē", '一起': "yìqǐ", '一个': "yí ge",
 }
 for zh, py in NAMES.items():
     WORDS[zh] = py
@@ -143,6 +143,8 @@ def convert(text):
         s = out[i][1]
         if c == '谁':
             s = 'shei2'
+        if c == '得' and 0 < i < n - 1 and HAN(out[i - 1][0]) and out[i + 1][0] in '很太特非好多快慢极真更最挺有清楚怎么不没得':
+            s = 'de5'
         if c == '都':
             s = 'dou1'
         if c == '只' and not (i + 1 < n and out[i + 1][0] in '有是要好能'):
@@ -189,7 +191,7 @@ def py_name(zh):
 # ---------- đọc nguồn ----------
 data = {}
 order = []
-for fn in ('dialogues-h1.txt', 'dialogues-h2.txt'):
+for fn in ('dialogues-h1.txt', 'dialogues-h2.txt', 'dialogues-h3.txt'):
     cur, sec = None, None
     with open(os.path.join(ROOT, 'scripts', fn), encoding='utf-8') as f:
         for ln in f:

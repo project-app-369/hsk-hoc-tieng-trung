@@ -6,14 +6,14 @@ const vm = require('vm');
 
 const root = path.join(__dirname, '..');
 const outDir = path.join(root, 'knowledge');
-const files = ['js/data-ph.js', 'js/data-hsk1a.js', 'js/data-hsk1b.js', 'js/data-hsk2.js', 'js/data-hsk2b.js', 'js/data-hsk2c.js', 'js/data-hsk2d.js'];
+const files = ['js/data-ph.js', 'js/data-hsk1a.js', 'js/data-hsk1b.js', 'js/data-hsk2.js', 'js/data-hsk2b.js', 'js/data-hsk2c.js', 'js/data-hsk2d.js', 'js/data-hsk3a.js', 'js/data-hsk3b.js', 'js/data-hsk3c.js'];
 
 const ctx = { window: {} };
 vm.createContext(ctx);
 for (const f of files) vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx);
 const lessons = ctx.window.LESSONS;
 
-const LEVELS = { PH: 'Phát âm', HSK1: 'HSK 1', HSK2: 'HSK 2' };
+const LEVELS = { PH: 'Phát âm', HSK1: 'HSK 1', HSK2: 'HSK 2', HSK3: 'HSK 3' };
 const fileName = (l) => `${l.id}.md`;
 const title = (l) => `${LEVELS[l.level]}${l.level === 'PH' ? '' : ' · Bài ' + l.n} — ${l.zh}`;
 

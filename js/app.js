@@ -17,7 +17,7 @@
   /* ---------- tiện ích hiển thị ---------- */
   const speakBtn = (text, label) =>
     '<button class="speak" type="button" data-say="' + esc(text) + '" aria-label="' + esc(label || 'Nghe') + '">' + ICONS.speaker + '</button>';
-  const numCls = (l) => (l.level === 'PH' ? 'ph' : l.level === 'HSK2' ? 'h2' : '');
+  const numCls = (l) => (l.level === 'PH' ? 'ph' : l.level === 'HSK2' ? 'h2' : l.level === 'HSK3' ? 'h3' : '');
   const switchHtml = (id, label, checked) =>
     '<label class="switch"><input type="checkbox" id="' + id + '"' + (checked ? ' checked' : '') + '><span class="sw-track"></span><span>' + esc(label) + '</span></label>';
   const ring = (pct, size) => {
@@ -115,10 +115,10 @@
       '</div>' +
       '<div id="lessonGroups"></div>';
     function update() {
-      const segs = [['ALL', 'Tất cả'], ['PH', 'Phát âm'], ['HSK1', 'HSK 1'], ['HSK2', 'HSK 2']];
+      const segs = [['ALL', 'Tất cả'], ['PH', 'Phát âm'], ['HSK1', 'HSK 1'], ['HSK2', 'HSK 2'], ['HSK3', 'HSK 3']];
       $('#lvSeg').innerHTML = segs.map((c) => '<button type="button" data-lv="' + c[0] + '" aria-pressed="' + (lvFilter === c[0]) + '">' + c[1] + '</button>').join('');
       let html = '';
-      ['PH', 'HSK1', 'HSK2'].forEach((lv) => {
+      ['PH', 'HSK1', 'HSK2', 'HSK3'].forEach((lv) => {
         if (lvFilter !== 'ALL' && lvFilter !== lv) return;
         const list = LESSONS.filter((l) => l.level === lv && matchesQuery(l, qText));
         if (!list.length) return;
@@ -402,7 +402,7 @@
         '<div class="small muted">' + cards.length + ' thẻ · đã thuộc ' + mastered + ' · còn ' + Math.max(0, fQueue.length - fIdx) + ' trong phiên</div>' +
       '</div>' +
       '<div id="stage"></div>';
-    $('#fLv').innerHTML = [['ALL', 'Tất cả'], ['HSK1', 'HSK 1'], ['HSK2', 'HSK 2']].map((c) => '<button type="button" data-fl="' + c[0] + '" aria-pressed="' + (fLv === c[0]) + '">' + c[1] + '</button>').join('');
+    $('#fLv').innerHTML = [['ALL', 'Tất cả'], ['HSK1', 'HSK 1'], ['HSK2', 'HSK 2'], ['HSK3', 'HSK 3']].map((c) => '<button type="button" data-fl="' + c[0] + '" aria-pressed="' + (fLv === c[0]) + '">' + c[1] + '</button>').join('');
     $('#fLv').addEventListener('click', (e) => { const b = e.target.closest('[data-fl]'); if (!b) return; fLv = b.getAttribute('data-fl'); fLesson = 'ALL'; fQueue = []; viewFlash(); });
     $('#fLesson').addEventListener('change', (e) => { fLesson = e.target.value; fQueue = []; viewFlash(); });
     $('#fDir').addEventListener('click', (e) => { const b = e.target.closest('[data-d]'); if (!b) return; fDir = b.getAttribute('data-d'); fQueue = []; viewFlash(); });
@@ -507,7 +507,7 @@
       '<div class="card fc-settings"><div class="seg" id="rvLv" role="group" aria-label="Cấp độ"></div>' +
       '<div class="row"><span class="small muted">Số câu:</span><div class="seg" id="rvN" role="group" aria-label="Số câu"></div></div></div>' +
       '<div id="rvBody"></div>';
-    $('#rvLv').innerHTML = [['ALL', 'Tất cả'], ['PH', 'Phát âm'], ['HSK1', 'HSK 1'], ['HSK2', 'HSK 2']].map((c) => '<button type="button" data-v="' + c[0] + '" aria-pressed="' + (rvLv === c[0]) + '">' + c[1] + '</button>').join('');
+    $('#rvLv').innerHTML = [['ALL', 'Tất cả'], ['PH', 'Phát âm'], ['HSK1', 'HSK 1'], ['HSK2', 'HSK 2'], ['HSK3', 'HSK 3']].map((c) => '<button type="button" data-v="' + c[0] + '" aria-pressed="' + (rvLv === c[0]) + '">' + c[1] + '</button>').join('');
     $('#rvN').innerHTML = [5, 10, 20].map((n) => '<button type="button" data-n="' + n + '" aria-pressed="' + (rvCount === n) + '">' + n + '</button>').join('');
     $('#rvLv').addEventListener('click', (e) => { const b = e.target.closest('[data-v]'); if (b) { rvLv = b.getAttribute('data-v'); viewReview(); } });
     $('#rvN').addEventListener('click', (e) => { const b = e.target.closest('[data-n]'); if (b) { rvCount = Number(b.getAttribute('data-n')); viewReview(); } });
@@ -570,7 +570,7 @@
           '<button type="button" data-t="dlg" aria-pressed="' + (coll.tab === 'dlg') + '">Hội thoại (' + nDlg + ')</button>' +
           '<button type="button" data-t="pat" aria-pressed="' + (coll.tab === 'pat') + '">Mẫu câu (' + nPat + ')</button></div>' +
         '<div class="seg" id="cLv" role="group" aria-label="Cấp độ">' +
-          [['ALL', 'Tất cả'], ['HSK1', 'HSK 1'], ['HSK2', 'HSK 2']].map((c) => '<button type="button" data-l="' + c[0] + '" aria-pressed="' + (coll.lv === c[0]) + '">' + c[1] + '</button>').join('') + '</div>' +
+          [['ALL', 'Tất cả'], ['HSK1', 'HSK 1'], ['HSK2', 'HSK 2'], ['HSK3', 'HSK 3']].map((c) => '<button type="button" data-l="' + c[0] + '" aria-pressed="' + (coll.lv === c[0]) + '">' + c[1] + '</button>').join('') + '</div>' +
       '</div>' +
       '<div id="cList"></div>';
     const paint = () => {
@@ -621,7 +621,7 @@
     const acc = db().stats.tot ? Math.round(db().stats.ok / db().stats.tot * 100) : 0;
     const practiced = Object.keys(db().writing).length;
     const week = H.last7(); const maxN = Math.max(1, ...week.map((d) => d.n));
-    const lvRows = ['PH', 'HSK1', 'HSK2'].map((lv) => {
+    const lvRows = ['PH', 'HSK1', 'HSK2', 'HSK3'].map((lv) => {
       const ls = LESSONS.filter((l) => l.level === lv);
       const d = ls.filter((l) => db().done[l.id]).length;
       const pct = ls.length ? Math.round(d / ls.length * 100) : 0;

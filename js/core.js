@@ -6,7 +6,7 @@
   const LESSONS = window.LESSONS || [];
   HSK.LESSONS = LESSONS;
 
-  HSK.LEVELS = { PH: 'Phát âm', HSK1: 'HSK 1', HSK2: 'HSK 2' };
+  HSK.LEVELS = { PH: 'Phát âm', HSK1: 'HSK 1', HSK2: 'HSK 2', HSK3: 'HSK 3' };
   HSK.SECTIONS = [
     { id: 'vocab', label: 'Từ mới' },
     { id: 'pron', label: 'Cách đọc' },

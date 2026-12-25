@@ -2,7 +2,7 @@
 const fs = require('fs'), vm = require('vm'), path = require('path');
 const root = path.join(__dirname, '..');
 const win = { LESSONS: [] }; vm.createContext(win); win.window = win;
-for (const f of ['data-ph', 'data-hsk1a', 'data-hsk1b', 'data-hsk2', 'data-hsk2b', 'data-hsk2c', 'data-hsk2d', 'data-extra', 'data-dialogues'])
+for (const f of ['data-ph', 'data-hsk1a', 'data-hsk1b', 'data-hsk2', 'data-hsk2b', 'data-hsk2c', 'data-hsk2d', 'data-hsk3a', 'data-hsk3b', 'data-hsk3c', 'data-extra', 'data-dialogues'])
   vm.runInContext(fs.readFileSync(path.join(root, 'js', f + '.js'), 'utf8'), win);
 const info = JSON.parse(fs.readFileSync(path.join(root, 'data/hanzi-info.json'), 'utf8'));
 const MARK = { ā:'a',á:'a',ǎ:'a',à:'a',ē:'e',é:'e',ě:'e',è:'e',ī:'i',í:'i',ǐ:'i',ì:'i',ō:'o',ó:'o',ǒ:'o',ò:'o',ū:'u',ú:'u',ǔ:'u',ù:'u',ǖ:'ü',ǘ:'ü',ǚ:'ü',ǜ:'ü' };
@@ -28,7 +28,7 @@ function sylls(py) { // tách pinyin thành âm tiết; ’ và khoảng trắng
 const problems = [];
 const say = (loc, msg) => problems.push(loc + ': ' + msg);
 const clean = (py) => py.toLowerCase().replace(/[^a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜüv]/g, '').replace(/v/g, 'ü');
-const FL = { '一': ['yī','yí','yì','yi','yāo','yao'], '不': ['bù','bú','bu'], '了': ['le','liǎo','liao'], '的': ['de','dí','dì','dī'], '得': ['de','dé','děi'], '地': ['de','dì'], '着': ['zhe','zháo','zhuó'], '么': ['me','ma'], '们': ['men'], '子': ['zi','zǐ'], '吗': ['ma','mǎ'], '吧': ['ba','bā'], '呢': ['ne','ní'], '啊': ['a','ya','na','wa','á','ā'], '呀': ['ya','yā','a'], '儿': ['r','er','ér'], '喂': ['wèi','wéi'], '谁': ['shéi','shuí'], '便': ['pián','biàn'], '觉': ['jiào','jué'], '长': ['cháng','zhǎng'], '好': ['hǎo','hào','hāo'], '教': ['jiāo','jiào'], '会': ['huì','huǐ','kuài'], '妮': ['nī','ní'], '兴': ['xīng','xìng'], '只': ['zhī','zhǐ'], '都': ['dōu','dū'] };
+const FL = { '一': ['yī','yí','yì','yi','yāo','yao'], '不': ['bù','bú','bu'], '了': ['le','liǎo','liao'], '的': ['de','dí','dì','dī'], '得': ['de','dé','děi'], '地': ['de','dì'], '着': ['zhe','zháo','zhuó'], '么': ['me','ma'], '们': ['men'], '子': ['zi','zǐ'], '吗': ['ma','mǎ'], '吧': ['ba','bā'], '呢': ['ne','ní'], '啊': ['a','ya','na','wa','á','ā'], '呀': ['ya','yā','a'], '儿': ['r','er','ér'], '喂': ['wèi','wéi'], '谁': ['shéi','shuí'], '便': ['pián','biàn'], '觉': ['jiào','jué'], '长': ['cháng','zhǎng'], '好': ['hǎo','hào','hāo'], '教': ['jiāo','jiào'], '会': ['huì','huǐ','kuài'], '妮': ['nī','ní'], '兴': ['xīng','xìng'], '只': ['zhī','zhǐ'], '都': ['dōu','dū'], '为': ['wéi','wèi'], '假': ['jià','jiǎ'], '相': ['xiāng','xiàng'], '干': ['gān','gàn'], '乐': ['lè','yuè'], '行': ['xíng','háng'], '重': ['zhòng','chóng'], '还': ['hái','huán'], '数': ['shù','shǔ'], '发': ['fā','fà'], '种': ['zhǒng','zhòng'], '差': ['chà','chā'], '空': ['kōng','kòng'], '看': ['kàn','kān'], '应': ['yīng','yìng'], '难': ['nán','nàn'], '当': ['dāng','dàng'], '转': ['zhuǎn','zhuàn'], '倒': ['dǎo','dào'], '降': ['jiàng','xiáng'], '调': ['diào','tiáo'], '传': ['chuán','zhuàn'], '背': ['bèi','bēi'], '量': ['liàng','liáng'], '少': ['shǎo','shào'], '将': ['jiāng','jiàng'], '处': ['chù','chǔ'], '没': ['méi','mò'], '咱': ['zán','zá'], '角': ['jiǎo','jué'], '朝': ['cháo','zhāo'], '度': ['dù','duó'], '率': ['lǜ','shuài'], '累': ['lèi','léi'], '散': ['sàn','sǎn'], '提': ['tí','dī'], '担': ['dān','dàn'], '血': ['xuè','xiě'] };
 function cands(c, strict) {
   const e = info[c]; let list = [...(FL[c] || []), ...((e && e.py) || [])].map((x) => x.toLowerCase());
   if (!strict) list = list.map(base);

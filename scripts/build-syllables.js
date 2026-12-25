@@ -37,7 +37,7 @@ function gbLevel1() {
 (async () => {
   const lvl1 = gbLevel1();
   console.log('GB2312 cấp 1:', lvl1.size, 'chữ');
-  const res = await fetch('https://cdn.jsdelivr.net/gh/skishore/makemeahanzi@master/dictionary.txt');
+  const res = await fetch('https://raw.githubusercontent.com/skishore/makemeahanzi/master/dictionary.txt');
   if (!res.ok) throw new Error('Không tải được từ điển: ' + res.status);
   const text = await res.text();
   let lesson = new Set();

@@ -246,14 +246,17 @@ svg { display: block; }
 .num { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; font-weight: 700; font-size: 16px; color: #fff; background: var(--accent); }
 .num.ph { background: #0f7a5a; }
 .num.h2 { background: #a3471a; }
+.num.h3 { background: #5a3d99; }
 .num.sm { width: 40px; height: 40px; border-radius: 12px; font-size: 14px; flex: 0 0 auto; }
 :root[data-theme="dark"] .num { color: #10152f; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .num { color: #10152f; } }
 :root[data-theme="dark"] .num.ph { background: #6fe0b8; }
 :root[data-theme="dark"] .num.h2 { background: #ffb38a; }
+:root[data-theme="dark"] .num.h3 { background: #c9b2ff; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .num.ph { background: #6fe0b8; }
   :root:not([data-theme="light"]) .num.h2 { background: #ffb38a; }
+  :root:not([data-theme="light"]) .num.h3 { background: #c9b2ff; }
 }
 .lc-body { min-width: 0; }
 .lc-lv { font-size: 12px; font-weight: 700; color: var(--ink-3); letter-spacing: .05em; text-transform: uppercase; }
