@@ -1538,7 +1538,7 @@ window.LESSONS = (window.LESSONS || []).concat([
       },
       {
         "zh": "我们周末一起去爬山吧！",
-        "py": "Wǒmen zhōu mò yìqǐ qù pá shān ba!",
+        "py": "Wǒmen zhōumò yìqǐ qù pá shān ba!",
         "vi": "Cuối tuần chúng ta cùng đi leo núi nhé!",
         "note": ""
       },
@@ -1978,7 +1978,7 @@ window.LESSONS = (window.LESSONS || []).concat([
       },
       {
         "zh": "图书馆里很安静。",
-        "py": "Tú shū guǎn lǐ hěn ānjìng.",
+        "py": "Túshūguǎn lǐ hěn ānjìng.",
         "vi": "Trong thư viện rất yên tĩnh.",
         "note": ""
       }

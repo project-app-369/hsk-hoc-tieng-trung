@@ -1114,7 +1114,7 @@ window.LESSONS = (window.LESSONS || []).concat([
           ],
           [
             "你只有一个星期的时间，学得会游泳吗？",
-            "Nǐ zhǐ yǒu yí ge xīngqī de shíjiān, xué dé huì yóuyǒng ma?",
+            "Nǐ zhǐyǒu yí ge xīngqī de shíjiān, xué dé huì yóuyǒng ma?",
             "Bạn chỉ có một tuần, học có biết bơi được không?"
           ]
         ]
@@ -1145,7 +1145,7 @@ window.LESSONS = (window.LESSONS || []).concat([
     "read": [
       {
         "zh": "我们学校每年秋天开运动会。",
-        "py": "Wǒmen xuéxiào měi nián qiū tiān kāi yùndònghuì.",
+        "py": "Wǒmen xuéxiào měi nián qiūtiān kāi yùndònghuì.",
         "vi": "Trường chúng tôi mỗi mùa thu đều tổ chức đại hội thể thao.",
         "note": ""
       },
@@ -1315,6 +1315,1325 @@ window.LESSONS = (window.LESSONS || []).concat([
         ],
         "a": 2,
         "exp": "运动会 yùndònghuì = đại hội thể thao."
+      }
+    ]
+  },
+  {
+    "id": "h3-10",
+    "level": "HSK3",
+    "n": 10,
+    "zh": "你明天再把书还给我",
+    "vi": "Ngày mai bạn trả sách lại cho tôi",
+    "src": "HSK3 3.0 BÀI 10.pptx",
+    "pron": [
+      "数学 shùxué: âm đầu sh là âm cong lưỡi, đầu lưỡi cuốn lên, khác với z, c, s.",
+      "清楚 qīngchu: âm tiết cuối chu đọc thanh nhẹ, ngắn và nhẹ, không có dấu thanh.",
+      "作业 zuòyè: hai thanh 4 liền nhau, âm tiết đầu rơi mạnh xuống nhưng không rơi hết, âm tiết sau rơi dứt khoát.",
+      "一般 yìbān: 一 đổi thanh theo âm tiết sau (trước thanh 4 đọc yí, trước thanh 1, 2, 3 đọc yì)."
+    ],
+    "writing": [],
+    "vocab": [
+      [
+        "数学",
+        "shùxué",
+        "danh",
+        "toán, môn Toán"
+      ],
+      [
+        "认真",
+        "rènzhēn",
+        "tính từ",
+        "nghiêm túc, chăm chỉ"
+      ],
+      [
+        "笔记",
+        "bǐjì",
+        "danh",
+        "ghi chép, vở ghi"
+      ],
+      [
+        "清楚",
+        "qīngchu",
+        "tính từ",
+        "rõ ràng, rõ"
+      ],
+      [
+        "黑板",
+        "hēibǎn",
+        "danh",
+        "bảng đen"
+      ],
+      [
+        "把",
+        "bǎ",
+        "giới từ",
+        "(đưa tân ngữ lên trước động từ)"
+      ],
+      [
+        "作业",
+        "zuòyè",
+        "danh",
+        "bài tập về nhà"
+      ],
+      [
+        "遍",
+        "biàn",
+        "lượng từ",
+        "lần (từ đầu đến cuối)"
+      ],
+      [
+        "提高",
+        "tígāo",
+        "động",
+        "nâng cao, cải thiện"
+      ],
+      [
+        "历史",
+        "lìshǐ",
+        "danh",
+        "lịch sử"
+      ],
+      [
+        "难",
+        "nán",
+        "tính từ",
+        "khó"
+      ],
+      [
+        "要求",
+        "yāoqiú",
+        "động",
+        "yêu cầu"
+      ],
+      [
+        "差",
+        "chà",
+        "tính từ",
+        "kém, tệ"
+      ],
+      [
+        "复习",
+        "fùxí",
+        "động",
+        "ôn tập"
+      ],
+      [
+        "外语",
+        "wàiyǔ",
+        "danh",
+        "ngoại ngữ"
+      ],
+      [
+        "当然",
+        "dāngrán",
+        "phó từ",
+        "đương nhiên, tất nhiên"
+      ],
+      [
+        "遇到",
+        "yùdào",
+        "động",
+        "gặp phải, gặp (tình cờ)"
+      ],
+      [
+        "办公室",
+        "bàngōngshì",
+        "danh",
+        "văn phòng"
+      ],
+      [
+        "页",
+        "yè",
+        "lượng từ",
+        "trang"
+      ],
+      [
+        "对话",
+        "duìhuà",
+        "danh",
+        "hội thoại, đối thoại"
+      ],
+      [
+        "明白",
+        "míngbai",
+        "động",
+        "hiểu, rõ"
+      ],
+      [
+        "讲",
+        "jiǎng",
+        "động",
+        "giảng, kể, nói"
+      ],
+      [
+        "句",
+        "jù",
+        "lượng từ",
+        "câu"
+      ],
+      [
+        "句子",
+        "jùzi",
+        "danh",
+        "câu"
+      ],
+      [
+        "年级",
+        "niánjí",
+        "danh",
+        "khối lớp, lớp"
+      ],
+      [
+        "后年",
+        "hòunián",
+        "danh",
+        "năm kia (năm sau nữa)"
+      ],
+      [
+        "一般",
+        "yìbān",
+        "tính từ",
+        "thông thường, nói chung"
+      ],
+      [
+        "努力",
+        "nǔlì",
+        "tính từ",
+        "chăm chỉ, nỗ lực"
+      ]
+    ],
+    "grammar": [
+      {
+        "t": "Câu chữ 把 (1): thay đổi vị trí",
+        "f": "S + 把 + O + V + 在 / 到 + nơi chốn",
+        "e": "把 đưa tân ngữ xác định lên trước động từ để nhấn mạnh hành động tác động lên nó làm vị trí thay đổi. Phó từ phủ định 不 / 没 và động từ năng nguyện đặt trước 把.",
+        "ex": [
+          [
+            "请把手放在桌子上。",
+            "Qǐng bǎ shǒu fàng zài zhuōzi shàng.",
+            "Hãy đặt tay lên bàn."
+          ],
+          [
+            "我把手机放在包里了。",
+            "Wǒ bǎ shǒujī fàng zài bāo lǐ le.",
+            "Tôi để điện thoại vào trong túi rồi."
+          ],
+          [
+            "老师把生词写在黑板上了。",
+            "Lǎoshī bǎ shēng cí xiě zài hēibǎn shàng le.",
+            "Cô giáo viết từ mới lên bảng."
+          ]
+        ]
+      },
+      {
+        "t": "Mẫu “在……上 / 中 / 下”",
+        "f": "在 + danh từ / cụm từ + 上 / 中 / 下",
+        "e": "在……上 chỉ phạm vi, phương diện; 在……中 chỉ phạm vi hay quá trình; 在……下 chỉ điều kiện, hoàn cảnh.",
+        "ex": [
+          [
+            "在学习上，遇到什么问题都可以问我。",
+            "Zài xuéxí shàng, yùdào shénme wèntí dōu kěyǐ wèn wǒ.",
+            "Về mặt học tập, gặp vấn đề gì cũng có thể hỏi tôi."
+          ],
+          [
+            "在老师的帮助下，我的成绩提高了。",
+            "Zài lǎoshī de bāngzhù xià, wǒ de chéngjì tígāo le.",
+            "Dưới sự giúp đỡ của thầy cô, thành tích của tôi đã tiến bộ."
+          ],
+          [
+            "在生活中，我们要多注意安全。",
+            "Zài shēnghuó zhōng, wǒmen yào duō zhùyì ān quán.",
+            "Trong cuộc sống, chúng ta cần chú ý an toàn nhiều hơn."
+          ]
+        ]
+      },
+      {
+        "t": "Câu chữ 把 (2): chuyển giao",
+        "f": "S + 把 + O₁ + V + 给 + O₂",
+        "e": "Biểu thị việc chuyển một vật xác định cho người khác, làm thay đổi quan hệ sở hữu.",
+        "ex": [
+          [
+            "你明天再把书还给我。",
+            "Nǐ míngtiān zài bǎ shū huán gěi wǒ.",
+            "Ngày mai bạn hãy trả sách lại cho tôi."
+          ],
+          [
+            "我把礼物送给她了。",
+            "Wǒ bǎ lǐwù sòng gěi tā le.",
+            "Tôi đã tặng quà cho cô ấy."
+          ],
+          [
+            "请你把这本书带给老师。",
+            "Qǐng nǐ bǎ zhè běn shū dài gěi lǎoshī.",
+            "Nhờ bạn mang quyển sách này cho thầy cô."
+          ]
+        ]
+      }
+    ],
+    "read": [
+      {
+        "zh": "你的数学书带了吗？",
+        "py": "Nǐ de shùxué shū dài le ma?",
+        "vi": "Bạn mang sách toán chưa?",
+        "note": ""
+      },
+      {
+        "zh": "妹妹做事情很认真。",
+        "py": "Mèimei zuò shìqing hěn rènzhēn.",
+        "vi": "Em gái làm việc rất nghiêm túc.",
+        "note": ""
+      },
+      {
+        "zh": "认真学习能提高成绩。",
+        "py": "Rènzhēn xuéxí néng tígāo chéngjì.",
+        "vi": "Chăm chỉ học tập có thể nâng cao thành tích.",
+        "note": ""
+      },
+      {
+        "zh": "我看不清楚黑板上的字。",
+        "py": "Wǒ kàn bù qīngchu hēibǎn shàng de zì.",
+        "vi": "Tôi không nhìn rõ chữ trên bảng.",
+        "note": "看不清楚: không nhìn rõ (bổ ngữ khả năng)."
+      },
+      {
+        "zh": "请你读一遍课文。",
+        "py": "Qǐng nǐ dú yí biàn kè wén.",
+        "vi": "Mời bạn đọc bài khóa một lần.",
+        "note": ""
+      },
+      {
+        "zh": "回家后我要复习今天学习的内容。",
+        "py": "Huí jiā hòu wǒ yào fùxí jīntiān xuéxí de nèi róng.",
+        "vi": "Về nhà tôi phải ôn lại nội dung hôm nay.",
+        "note": ""
+      },
+      {
+        "zh": "你说了这么多，我还是不明白。",
+        "py": "Nǐ shuō le zhème duō, wǒ háishi bù míngbai.",
+        "vi": "Bạn nói nhiều vậy mà tôi vẫn không hiểu.",
+        "note": ""
+      },
+      {
+        "zh": "她是一个很努力的人。",
+        "py": "Tā shì yí ge hěn nǔlì de rén.",
+        "vi": "Cô ấy là một người rất chăm chỉ.",
+        "note": ""
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Bài khóa 1: 同学让刘小雪做什么？",
+        "o": [
+          "看笔记",
+          "认真记笔记",
+          "介绍学习方法"
+        ],
+        "a": 2,
+        "exp": "Theo nội dung bài khóa 1, đáp án đúng là: 介绍学习方法."
+      },
+      {
+        "q": "Bài khóa 1: 同学听了刘小雪的学习方法后，有什么打算？",
+        "o": [
+          "认真听课",
+          "认真记笔记",
+          "每天写作业"
+        ],
+        "a": 1,
+        "exp": "Theo nội dung bài khóa 1, đáp án đúng là: 认真记笔记."
+      },
+      {
+        "q": "Bài khóa 2: 刘小雪觉得昨天的考试怎么样？",
+        "o": [
+          "外语没考好",
+          "历史有点儿难",
+          "数学考得还可以"
+        ],
+        "a": 1,
+        "exp": "Theo nội dung bài khóa 2, đáp án đúng là: 历史有点儿难."
+      },
+      {
+        "q": "Bài khóa 2: 关于那几个外语题，可以知道什么？",
+        "o": [
+          "小雪会做",
+          "要去问老师",
+          "小雪的同学会做"
+        ],
+        "a": 1,
+        "exp": "Theo nội dung bài khóa 2, đáp án đúng là: 要去问老师."
+      },
+      {
+        "q": "Bài khóa 3: 他们的问题在书上第几页？",
+        "o": [
+          "第五页",
+          "第七页",
+          "第十五页"
+        ],
+        "a": 0,
+        "exp": "Theo nội dung bài khóa 3, đáp án đúng là: 第五页."
+      },
+      {
+        "q": "Bài khóa 3: 李老师讲完，刘小雪和同学听懂了吗？",
+        "o": [
+          "没听懂",
+          "都明白了",
+          "还有几个不明白"
+        ],
+        "a": 0,
+        "exp": "Theo nội dung bài khóa 3, đáp án đúng là: 没听懂."
+      },
+      {
+        "q": "Bài khóa 4: 刘小雪现在读几年级？",
+        "o": [
+          "小学六年级",
+          "初中二年级",
+          "高中一年级"
+        ],
+        "a": 1,
+        "exp": "Theo nội dung bài khóa 4, đáp án đúng là: 初中二年级."
+      },
+      {
+        "q": "Bài khóa 4: 在白家月的影响下，刘小雪喜欢做什么了？",
+        "o": [
+          "拍照",
+          "努力学习",
+          "给朋友看照片"
+        ],
+        "a": 0,
+        "exp": "Theo nội dung bài khóa 4, đáp án đúng là: 拍照."
+      },
+      {
+        "q": "“对话” (duìhuà) có nghĩa là:",
+        "o": [
+          "(đưa tân ngữ lên trước động từ)",
+          "hội thoại, đối thoại",
+          "nâng cao, cải thiện",
+          "thông thường, nói chung"
+        ],
+        "a": 1,
+        "exp": "对话 duìhuà = hội thoại, đối thoại."
+      },
+      {
+        "q": "“rõ ràng, rõ” trong tiếng Trung là:",
+        "o": [
+          "历史",
+          "笔记",
+          "清楚",
+          "作业"
+        ],
+        "a": 2,
+        "exp": "清楚 qīngchu = rõ ràng, rõ."
+      },
+      {
+        "q": "“遍” (biàn) có nghĩa là:",
+        "o": [
+          "lần (từ đầu đến cuối)",
+          "câu",
+          "nâng cao, cải thiện",
+          "kém, tệ"
+        ],
+        "a": 0,
+        "exp": "遍 biàn = lần (từ đầu đến cuối)."
+      },
+      {
+        "q": "“câu” trong tiếng Trung là:",
+        "o": [
+          "努力",
+          "历史",
+          "句子",
+          "作业"
+        ],
+        "a": 2,
+        "exp": "句子 jùzi = câu."
+      }
+    ]
+  },
+  {
+    "id": "h3-11",
+    "level": "HSK3",
+    "n": 11,
+    "zh": "看来我没办法解决这个问题",
+    "vi": "Xem ra tôi không có cách giải quyết vấn đề này",
+    "src": "HSK3 3.0 BÀI 11.pptx",
+    "pron": [
+      "会议 huìyì: hai thanh 4 liền nhau, âm tiết đầu rơi mạnh xuống nhưng không rơi hết, âm tiết sau rơi dứt khoát.",
+      "经理 jīnglǐ: j, q, x chỉ ghép với vần i hoặc ü; u sau chúng thực chất là ü.",
+      "声音 shēngyīn: âm đầu sh là âm cong lưỡi, đầu lưỡi cuốn lên, khác với z, c, s."
+    ],
+    "writing": [],
+    "vocab": [
+      [
+        "会议",
+        "huìyì",
+        "danh",
+        "cuộc họp, hội nghị"
+      ],
+      [
+        "经理",
+        "jīnglǐ",
+        "danh",
+        "giám đốc, quản lý"
+      ],
+      [
+        "开会",
+        "kāihuì",
+        "động",
+        "họp"
+      ],
+      [
+        "后天",
+        "hòutiān",
+        "danh",
+        "ngày kia"
+      ],
+      [
+        "地点",
+        "dìdiǎn",
+        "danh",
+        "địa điểm"
+      ],
+      [
+        "室",
+        "shì",
+        "hậu tố",
+        "phòng"
+      ],
+      [
+        "发",
+        "fā",
+        "động",
+        "gửi, phát"
+      ],
+      [
+        "笔记本电脑",
+        "bǐjìběn diànnǎo",
+        "danh",
+        "máy tính xách tay"
+      ],
+      [
+        "或者",
+        "huòzhě",
+        "liên từ",
+        "hoặc"
+      ],
+      [
+        "声音",
+        "shēngyīn",
+        "danh",
+        "giọng, âm thanh"
+      ],
+      [
+        "看来",
+        "kànlái",
+        "động",
+        "xem ra, có vẻ"
+      ],
+      [
+        "办法",
+        "bànfǎ",
+        "danh",
+        "cách, biện pháp"
+      ],
+      [
+        "解决",
+        "jiějué",
+        "động",
+        "giải quyết"
+      ],
+      [
+        "只能",
+        "zhǐnéng",
+        "phó từ",
+        "chỉ có thể, đành phải"
+      ],
+      [
+        "别人",
+        "biérén",
+        "đại từ",
+        "người khác"
+      ],
+      [
+        "请假",
+        "qǐngjià",
+        "động",
+        "xin nghỉ phép"
+      ],
+      [
+        "同事",
+        "tóngshì",
+        "danh",
+        "đồng nghiệp"
+      ],
+      [
+        "休假",
+        "xiūjià",
+        "động",
+        "nghỉ phép"
+      ],
+      [
+        "怕",
+        "pà",
+        "động",
+        "sợ, e rằng"
+      ],
+      [
+        "邮箱",
+        "yóuxiāng",
+        "danh",
+        "hộp thư điện tử"
+      ],
+      [
+        "愿意",
+        "yuànyì",
+        "năng nguyện",
+        "bằng lòng, muốn"
+      ],
+      [
+        "城市",
+        "chéngshì",
+        "danh",
+        "thành phố"
+      ],
+      [
+        "离开",
+        "líkāi",
+        "động",
+        "rời đi, rời khỏi"
+      ],
+      [
+        "机会",
+        "jīhuì",
+        "danh",
+        "cơ hội"
+      ],
+      [
+        "为",
+        "wèi",
+        "giới từ",
+        "vì, cho"
+      ],
+      [
+        "生活",
+        "shēnghuó",
+        "danh",
+        "cuộc sống; sống"
+      ],
+      [
+        "或",
+        "huò",
+        "liên từ",
+        "hoặc"
+      ]
+    ],
+    "grammar": [
+      {
+        "t": "Câu hỏi lựa chọn 还是 và 或者",
+        "f": "A 还是 B ? ; A 或者 B",
+        "e": "还是 dùng trong câu hỏi, đưa ra hai hay nhiều lựa chọn để người nghe chọn một. 或者 dùng trong câu trần thuật, nghĩa là “hoặc”.",
+        "ex": [
+          [
+            "我们用会议室的电脑还是自己的笔记本电脑？",
+            "Wǒmen yòng huìyì shì de diànnǎo háishi zìjǐ de bǐjì běn diànnǎo?",
+            "Chúng ta dùng máy tính phòng họp hay laptop của mình?"
+          ],
+          [
+            "会议室的电脑或者自己的电脑都可以。",
+            "Huìyì shì de diànnǎo huòzhě zìjǐ de diànnǎo dōu kěyǐ.",
+            "Máy phòng họp hoặc máy của mình đều được."
+          ],
+          [
+            "你想喝茶还是喝咖啡？",
+            "Nǐ xiǎng hē chá háishi hē kāfēi?",
+            "Bạn muốn uống trà hay cà phê?"
+          ]
+        ]
+      },
+      {
+        "t": "Cụm cố định “看来”",
+        "f": "看来 + kết luận",
+        "e": "Sau khi quan sát, suy nghĩ, người nói đưa ra phân tích hoặc suy đoán về tình hình hiện tại: “xem ra”.",
+        "ex": [
+          [
+            "看来我没办法解决这个问题。",
+            "Kànlái wǒ méi bànfǎ jiějué zhège wèntí.",
+            "Xem ra tôi không có cách giải quyết vấn đề này."
+          ],
+          [
+            "看来今天不下雨。",
+            "Kànlái jīntiān bú xiàyǔ.",
+            "Xem ra hôm nay không mưa."
+          ],
+          [
+            "看来这个方法很好。",
+            "Kànlái zhège fāngfǎ hěn hǎo.",
+            "Xem ra cách này rất hay."
+          ]
+        ]
+      },
+      {
+        "t": "Câu chữ 把 (3): tạo kết quả",
+        "f": "S + 把 + O + V + bổ ngữ kết quả",
+        "e": "Hành động tác động lên người hay vật xác định và gây ra một kết quả hoặc thay đổi nào đó.",
+        "ex": [
+          [
+            "你帮我把电脑接好吧。",
+            "Nǐ bāng wǒ bǎ diànnǎo jiē hǎo ba.",
+            "Bạn giúp tôi nối máy tính cho xong nhé."
+          ],
+          [
+            "我把作业写完了。",
+            "Wǒ bǎ zuòyè xiě wán le.",
+            "Tôi làm xong bài tập rồi."
+          ],
+          [
+            "请把门关好。",
+            "Qǐng bǎ mén guān hǎo.",
+            "Xin hãy đóng cửa lại cẩn thận."
+          ]
+        ]
+      },
+      {
+        "t": "Mẫu “对……来说”",
+        "f": "对 + người / đối tượng + 来说，……",
+        "e": "Chỉ rõ đối tượng mà quan điểm, cảm nhận hay tình huống được nói đến: “đối với… mà nói”.",
+        "ex": [
+          [
+            "对我来说，生活也很重要。",
+            "Duì wǒ lái shuō, shēnghuó yě hěn zhòngyào.",
+            "Đối với tôi, cuộc sống cũng rất quan trọng."
+          ],
+          [
+            "对孩子来说，这本书有点儿难。",
+            "Duì háizi lái shuō, zhè běn shū yǒudiǎnr nán.",
+            "Đối với trẻ em, quyển sách này hơi khó."
+          ],
+          [
+            "对学生来说，认真学习最重要。",
+            "Duì xuésheng lái shuō, rènzhēn xuéxí zuì zhòngyào.",
+            "Đối với học sinh, chăm chỉ học tập là quan trọng nhất."
+          ]
+        ]
+      }
+    ],
+    "read": [
+      {
+        "zh": "下午的会议，我不能去参加了。",
+        "py": "Xiàwǔ de huìyì, wǒ bù néng qù cānjiā le.",
+        "vi": "Cuộc họp chiều nay tôi không thể tham dự được.",
+        "note": ""
+      },
+      {
+        "zh": "她是公司里最年轻的经理。",
+        "py": "Tā shì gōngsī lǐ zuì niánqīng de jīnglǐ.",
+        "vi": "Cô ấy là giám đốc trẻ nhất công ty.",
+        "note": ""
+      },
+      {
+        "zh": "请在纸上写下时间和地点。",
+        "py": "Qǐng zài zhǐ shàng xiě xià shíjiān hé dìdiǎn.",
+        "vi": "Hãy viết thời gian và địa điểm lên giấy.",
+        "note": ""
+      },
+      {
+        "zh": "你可以给我写信，或者打电话。",
+        "py": "Nǐ kěyǐ gěi wǒ xiě xìn, huòzhě dǎ diànhuà.",
+        "vi": "Bạn có thể viết thư cho tôi hoặc gọi điện.",
+        "note": ""
+      },
+      {
+        "zh": "没有车，我们只能走路。",
+        "py": "Méiyǒu chē, wǒmen zhǐnéng zǒulù.",
+        "vi": "Không có xe, chúng ta chỉ có thể đi bộ.",
+        "note": ""
+      },
+      {
+        "zh": "我身体不太舒服，想请一天假。",
+        "py": "Wǒ shēntǐ bú tài shūfu, xiǎng qǐng yì tiān jiǎ.",
+        "vi": "Tôi hơi mệt, muốn xin nghỉ một ngày.",
+        "note": ""
+      },
+      {
+        "zh": "请大家把作业发到老师的邮箱。",
+        "py": "Qǐng dàjiā bǎ zuòyè fā dào lǎoshī de yóuxiāng.",
+        "vi": "Mời mọi người gửi bài tập vào hộp thư của thầy.",
+        "note": ""
+      },
+      {
+        "zh": "这是一个很好的机会。",
+        "py": "Zhè shì yí ge hěn hǎo de jīhuì.",
+        "vi": "Đây là một cơ hội rất tốt.",
+        "note": ""
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Bài khóa 1: 王一雪和杨同乐在说什么？",
+        "o": [
+          "下午的会议",
+          "经理在哪儿",
+          "怎么发邮件"
+        ],
+        "a": 0,
+        "exp": "Theo nội dung bài khóa 1, đáp án đúng là: 下午的会议."
+      },
+      {
+        "q": "Bài khóa 1: 杨同乐为什么要给大家发邮件？",
+        "o": [
+          "找大家来开会",
+          "告诉大家带笔记本电脑",
+          "告诉大家会议时间和地点"
+        ],
+        "a": 2,
+        "exp": "Theo nội dung bài khóa 1, đáp án đúng là: 告诉大家会议时间和地点."
+      },
+      {
+        "q": "Bài khóa 2: 杨同乐在帮助王一雪做什么？",
+        "o": [
+          "发邮件",
+          "看邮件",
+          "解决电脑的问题"
+        ],
+        "a": 2,
+        "exp": "Theo nội dung bài khóa 2, đáp án đúng là: 解决电脑的问题."
+      },
+      {
+        "q": "Bài khóa 2: 杨同乐解决这个问题了吗？",
+        "o": [
+          "解决了",
+          "没有，要上网查一下",
+          "没有，要找别人来帮忙"
+        ],
+        "a": 2,
+        "exp": "Theo nội dung bài khóa 2, đáp án đúng là: 没有，要找别人来帮忙."
+      },
+      {
+        "q": "Bài khóa 3: 王一雪这几天为什么特别忙？",
+        "o": [
+          "经理不在",
+          "每天开会",
+          "好几个同事没来"
+        ],
+        "a": 2,
+        "exp": "Theo nội dung bài khóa 3, đáp án đúng là: 好几个同事没来."
+      },
+      {
+        "q": "Bài khóa 3: 杨同乐吃完饭要做什么？",
+        "o": [
+          "帮同事请假",
+          "给公司发邮件",
+          "帮王一雪把工作做完"
+        ],
+        "a": 2,
+        "exp": "Theo nội dung bài khóa 3, đáp án đúng là: 帮王一雪把工作做完."
+      },
+      {
+        "q": "Bài khóa 4: 王一雪最近在想什么问题？",
+        "o": [
+          "上海的机会多不多",
+          "喜欢不喜欢现在的工作",
+          "愿意不愿意去别的城市工作"
+        ],
+        "a": 2,
+        "exp": "Theo nội dung bài khóa 4, đáp án đúng là: 愿意不愿意去别的城市工作."
+      },
+      {
+        "q": "Bài khóa 4: 王一雪为什么不想去上海工作？",
+        "o": [
+          "上海没有什么机会",
+          "她不愿意离开家人",
+          "她不认识上海的同事"
+        ],
+        "a": 1,
+        "exp": "Theo nội dung bài khóa 4, đáp án đúng là: 她不愿意离开家人."
+      },
+      {
+        "q": "“怕” (pà) có nghĩa là:",
+        "o": [
+          "vì, cho",
+          "ngày kia",
+          "xin nghỉ phép",
+          "sợ, e rằng"
+        ],
+        "a": 3,
+        "exp": "怕 pà = sợ, e rằng."
+      },
+      {
+        "q": "“hộp thư điện tử” trong tiếng Trung là:",
+        "o": [
+          "地点",
+          "城市",
+          "开会",
+          "邮箱"
+        ],
+        "a": 3,
+        "exp": "邮箱 yóuxiāng = hộp thư điện tử."
+      },
+      {
+        "q": "“只能” (zhǐnéng) có nghĩa là:",
+        "o": [
+          "hoặc",
+          "cách, biện pháp",
+          "cuộc họp, hội nghị",
+          "chỉ có thể, đành phải"
+        ],
+        "a": 3,
+        "exp": "只能 zhǐnéng = chỉ có thể, đành phải."
+      },
+      {
+        "q": "“cách, biện pháp” trong tiếng Trung là:",
+        "o": [
+          "同事",
+          "看来",
+          "城市",
+          "办法"
+        ],
+        "a": 3,
+        "exp": "办法 bànfǎ = cách, biện pháp."
+      }
+    ]
+  },
+  {
+    "id": "h3-12",
+    "level": "HSK3",
+    "n": 12,
+    "zh": "这个季节天气变化很快",
+    "vi": "Mùa này thời tiết thay đổi rất nhanh",
+    "src": "HSK3 3.0 BÀI 12.pptx",
+    "pron": [
+      "地方 dìfang: âm tiết cuối fang đọc thanh nhẹ, ngắn và nhẹ, không có dấu thanh.",
+      "新闻 xīnwén: j, q, x chỉ ghép với vần i hoặc ü; u sau chúng thực chất là ü.",
+      "变化 biànhuà: hai thanh 4 liền nhau, âm tiết đầu rơi mạnh xuống nhưng không rơi hết, âm tiết sau rơi dứt khoát.",
+      "常常 chángcháng: âm đầu ch là âm cong lưỡi, đầu lưỡi cuốn lên, khác với z, c, s."
+    ],
+    "writing": [],
+    "vocab": [
+      [
+        "街",
+        "jiē",
+        "danh",
+        "phố, đường phố"
+      ],
+      [
+        "开花",
+        "kāihuā",
+        "động",
+        "nở hoa"
+      ],
+      [
+        "公园",
+        "gōngyuán",
+        "danh",
+        "công viên"
+      ],
+      [
+        "船",
+        "chuán",
+        "danh",
+        "thuyền"
+      ],
+      [
+        "工作日",
+        "gōngzuòrì",
+        "danh",
+        "ngày làm việc"
+      ],
+      [
+        "地方",
+        "dìfang",
+        "danh",
+        "nơi, chỗ, địa điểm"
+      ],
+      [
+        "刚才",
+        "gāngcái",
+        "danh",
+        "vừa nãy, lúc nãy"
+      ],
+      [
+        "刮",
+        "guā",
+        "động",
+        "thổi (gió)"
+      ],
+      [
+        "风",
+        "fēng",
+        "danh",
+        "gió"
+      ],
+      [
+        "新闻",
+        "xīnwén",
+        "danh",
+        "tin tức"
+      ],
+      [
+        "伞",
+        "sǎn",
+        "danh",
+        "ô, dù"
+      ],
+      [
+        "借",
+        "jiè",
+        "động",
+        "mượn, cho mượn"
+      ],
+      [
+        "把",
+        "bǎ",
+        "lượng từ",
+        "cái (đồ vật có cán, có tay cầm)"
+      ],
+      [
+        "雨衣",
+        "yǔyī",
+        "danh",
+        "áo mưa"
+      ],
+      [
+        "变",
+        "biàn",
+        "động",
+        "thay đổi, biến đổi"
+      ],
+      [
+        "季节",
+        "jìjié",
+        "danh",
+        "mùa, thời vụ"
+      ],
+      [
+        "变化",
+        "biànhuà",
+        "danh",
+        "sự thay đổi; thay đổi"
+      ],
+      [
+        "冬天",
+        "dōngtiān",
+        "danh",
+        "mùa đông"
+      ],
+      [
+        "常常",
+        "chángcháng",
+        "phó từ",
+        "thường xuyên"
+      ],
+      [
+        "关注",
+        "guānzhù",
+        "động",
+        "quan tâm, theo dõi"
+      ],
+      [
+        "四季",
+        "sìjì",
+        "danh",
+        "bốn mùa"
+      ],
+      [
+        "春天",
+        "chūntiān",
+        "danh",
+        "mùa xuân"
+      ],
+      [
+        "夏天",
+        "xiàtiān",
+        "danh",
+        "mùa hè"
+      ],
+      [
+        "凉快",
+        "liángkuai",
+        "tính từ",
+        "mát mẻ"
+      ],
+      [
+        "秋天",
+        "qiūtiān",
+        "danh",
+        "mùa thu"
+      ],
+      [
+        "叶子",
+        "yèzi",
+        "danh",
+        "lá cây"
+      ],
+      [
+        "变成",
+        "biànchéng",
+        "động",
+        "trở thành, biến thành"
+      ]
+    ],
+    "grammar": [
+      {
+        "t": "Câu phức lựa chọn “或者……，或者……”",
+        "f": "或者 + A，或者 + B",
+        "e": "Biểu thị chọn một trong hai hay nhiều khả năng, thường dùng trong khẩu ngữ.",
+        "ex": [
+          [
+            "或者明天去，或者后天去，我给你打电话。",
+            "Huòzhě míngtiān qù, huòzhě hòutiān qù, wǒ gěi nǐ dǎ diànhuà.",
+            "Hoặc mai đi, hoặc ngày kia đi, tôi sẽ gọi điện cho bạn."
+          ],
+          [
+            "我们或者今天去电影院看电影，或者明天在家看电影。",
+            "Wǒmen huòzhě jīntiān qù diànyǐngyuàn kàn diànyǐng, huòzhě míngtiān zài jiā kàn diànyǐng.",
+            "Chúng ta hoặc hôm nay ra rạp xem phim, hoặc mai xem phim ở nhà."
+          ]
+        ]
+      },
+      {
+        "t": "Nghĩa mở rộng của bổ ngữ xu hướng (2): 起来",
+        "f": "động từ / tính từ + 起来 ; động từ + tân ngữ xen giữa 起 và 来",
+        "e": "起来 đặt sau động từ hay tính từ, biểu thị hành động bắt đầu diễn ra hoặc chuyển sang trạng thái mới. Nếu động từ có tân ngữ thì tân ngữ đứng giữa 起 và 来.",
+        "ex": [
+          [
+            "雨已经下起来了。",
+            "Yǔ yǐjīng xià qǐ lái le.",
+            "Mưa đã bắt đầu rơi rồi."
+          ],
+          [
+            "最近天气热起来了。",
+            "Zuìjìn tiānqì rè qǐ lái le.",
+            "Dạo này trời bắt đầu nóng lên."
+          ],
+          [
+            "怎么突然就刮起风来了？",
+            "Zěnme tūrán jiù guā qǐ fēng lái le?",
+            "Sao đột nhiên nổi gió lên vậy?"
+          ]
+        ]
+      },
+      {
+        "t": "Phó từ phạm vi “就”",
+        "f": "就 + động từ + số lượng",
+        "e": "Đặt trước động từ có số lượng để người nói nhấn mạnh số lượng ít, mức độ nhẹ, thời gian ngắn hoặc sớm hơn mong đợi.",
+        "ex": [
+          [
+            "北京常常下雪，但听说今年就下了一次。",
+            "Běijīng chángcháng xiàxuě, dàn tīng shuō jīnnián jiù xià le yí cì.",
+            "Bắc Kinh thường có tuyết, nhưng nghe nói năm nay mới có một lần."
+          ],
+          [
+            "他昨天就看了十分钟书。",
+            "Tā zuótiān jiù kàn le shí fēn zhōng shū.",
+            "Hôm qua anh ấy chỉ đọc sách có mười phút."
+          ],
+          [
+            "我每天书包里都放着雨伞，就今天没带。",
+            "Wǒ měi tiān shūbāo lǐ dōu fàng zhe yǔ sǎn, jiù jīntiān méi dài.",
+            "Ngày nào tôi cũng để ô trong cặp, chỉ riêng hôm nay không mang."
+          ]
+        ]
+      },
+      {
+        "t": "Nghĩa mở rộng của bổ ngữ xu hướng (3): 下来",
+        "f": "động từ / tính từ + 下来",
+        "e": "下来 đặt sau động từ hay tính từ, có thể biểu thị sự việc được giữ lại, cố định lại từ một lúc nào đó, hoặc chuyển sang trạng thái yên tĩnh, chậm lại.",
+        "ex": [
+          [
+            "这一年多住下来，我还是更喜欢北京的四季。",
+            "Zhè yì nián duō zhù xiàlái, wǒ háishi gèng xǐhuan Běijīng de sìjì.",
+            "Ở lại hơn một năm nay, tôi vẫn thích bốn mùa Bắc Kinh hơn."
+          ],
+          [
+            "请把这个电话号码记下来。",
+            "Qǐng bǎ zhège diànhuà hàomǎ jì xiàlái.",
+            "Hãy ghi số điện thoại này lại."
+          ],
+          [
+            "听了老师的话，大家都安静下来了。",
+            "Tīng le lǎoshī dehuà, dàjiā dōu ānjìng xiàlái le.",
+            "Nghe lời cô giáo, mọi người đều yên lặng lại."
+          ]
+        ]
+      }
+    ],
+    "read": [
+      {
+        "zh": "这条街上有很多商店。",
+        "py": "Zhè tiáo jiē shàng yǒu hěn duō shāngdiàn.",
+        "vi": "Trên con phố này có nhiều cửa hàng.",
+        "note": ""
+      },
+      {
+        "zh": "学校里的树开花了，很漂亮。",
+        "py": "Xuéxiào lǐ de shù kāihuā le, hěn piàoliang.",
+        "vi": "Cây trong trường nở hoa rồi, rất đẹp.",
+        "note": ""
+      },
+      {
+        "zh": "他工作日很忙，周末才有时间休息。",
+        "py": "Tā gōngzuòrì hěn máng, zhōumò cái yǒushí jiān xiūxi.",
+        "vi": "Ngày thường anh ấy rất bận, cuối tuần mới có thời gian nghỉ.",
+        "note": ""
+      },
+      {
+        "zh": "今天刮风，有点儿冷。",
+        "py": "Jīntiān guā fēng, yǒudiǎnr lěng.",
+        "vi": "Hôm nay có gió, hơi lạnh.",
+        "note": ""
+      },
+      {
+        "zh": "您好，我想借本书。",
+        "py": "Nín hǎo, wǒ xiǎng jiè běn shū.",
+        "vi": "Chào chị, tôi muốn mượn một quyển sách.",
+        "note": ""
+      },
+      {
+        "zh": "房间里有一把椅子。",
+        "py": "Fángjiān lǐ yǒu yì bǎ yǐzi.",
+        "vi": "Trong phòng có một cái ghế.",
+        "note": "把 là lượng từ cho vật có cán, tay cầm."
+      },
+      {
+        "zh": "这个季节的水果很好吃。",
+        "py": "Zhège jìjié de shuǐguǒ hěn hǎochī.",
+        "vi": "Trái cây mùa này rất ngon.",
+        "note": ""
+      },
+      {
+        "zh": "北京一年四季的天气都不一样。",
+        "py": "Běijīng yì nián sìjì de tiānqì dōu bù yíyàng.",
+        "vi": "Thời tiết bốn mùa ở Bắc Kinh đều không giống nhau.",
+        "note": ""
+      },
+      {
+        "zh": "秋天，树上的叶子变黄了。",
+        "py": "Qiūtiān, shù shàng de yèzi biàn huáng le.",
+        "vi": "Mùa thu, lá trên cây đã chuyển vàng.",
+        "note": ""
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Bài khóa 1: 这条街的环境怎么样？",
+        "o": [
+          "人很多",
+          "树很少",
+          "树都开花了"
+        ],
+        "a": 2,
+        "exp": "Theo nội dung bài khóa 1, đáp án đúng là: 树都开花了."
+      },
+      {
+        "q": "Bài khóa 1: 她们今天为什么不去公园？",
+        "o": [
+          "今天天气不好",
+          "今天是工作日",
+          "王老师没时间"
+        ],
+        "a": 2,
+        "exp": "Theo nội dung bài khóa 1, đáp án đúng là: 王老师没时间."
+      },
+      {
+        "q": "Bài khóa 2: 新闻里说今天会是什么天气？",
+        "o": [
+          "晴天",
+          "下雪",
+          "下雨"
+        ],
+        "a": 2,
+        "exp": "Theo nội dung bài khóa 2, đáp án đúng là: 下雨."
+      },
+      {
+        "q": "Bài khóa 2: 这个季节的天气是什么样的？",
+        "o": [
+          "变化很快",
+          "经常下雨",
+          "每天晴天"
+        ],
+        "a": 0,
+        "exp": "Theo nội dung bài khóa 2, đáp án đúng là: 变化很快."
+      },
+      {
+        "q": "Bài khóa 3: 王一飞来这里多长时间了？",
+        "o": [
+          "一年多了",
+          "两年多了",
+          "好多年了"
+        ],
+        "a": 0,
+        "exp": "Theo nội dung bài khóa 3, đáp án đúng là: 一年多了."
+      },
+      {
+        "q": "Bài khóa 3: 白家月是怎么知道今年很多地方都下雪少的？",
+        "o": [
+          "看新闻",
+          "问王老师",
+          "听朋友说"
+        ],
+        "a": 0,
+        "exp": "Theo nội dung bài khóa 3, đáp án đúng là: 看新闻."
+      },
+      {
+        "q": "Bài khóa 4: 王一飞喜欢哪个城市的四季？",
+        "o": [
+          "北京",
+          "她工作的地方",
+          "没有冬天的城市"
+        ],
+        "a": 0,
+        "exp": "Theo nội dung bài khóa 4, đáp án đúng là: 北京."
+      },
+      {
+        "q": "Bài khóa 4: 王一飞觉得北京哪个季节最舒服？",
+        "o": [
+          "春天",
+          "夏天",
+          "秋天"
+        ],
+        "a": 0,
+        "exp": "Theo nội dung bài khóa 4, đáp án đúng là: 春天."
+      },
+      {
+        "q": "“雨衣” (yǔyī) có nghĩa là:",
+        "o": [
+          "áo mưa",
+          "trở thành, biến thành",
+          "vừa nãy, lúc nãy",
+          "mùa hè"
+        ],
+        "a": 0,
+        "exp": "雨衣 yǔyī = áo mưa."
+      },
+      {
+        "q": "“vừa nãy, lúc nãy” trong tiếng Trung là:",
+        "o": [
+          "变化",
+          "常常",
+          "刚才",
+          "季节"
+        ],
+        "a": 2,
+        "exp": "刚才 gāngcái = vừa nãy, lúc nãy."
+      },
+      {
+        "q": "“关注” (guānzhù) có nghĩa là:",
+        "o": [
+          "thường xuyên",
+          "quan tâm, theo dõi",
+          "sự thay đổi; thay đổi",
+          "trở thành, biến thành"
+        ],
+        "a": 1,
+        "exp": "关注 guānzhù = quan tâm, theo dõi."
+      },
+      {
+        "q": "“nơi, chỗ, địa điểm” trong tiếng Trung là:",
+        "o": [
+          "秋天",
+          "新闻",
+          "叶子",
+          "地方"
+        ],
+        "a": 3,
+        "exp": "地方 dìfang = nơi, chỗ, địa điểm."
       }
     ]
   }

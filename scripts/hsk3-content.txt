@@ -428,3 +428,444 @@
 比赛快开始了，运动员们都很紧张。|Trận đấu sắp bắt đầu, các vận động viên đều rất hồi hộp.|
 他在比赛中得到了第一名。|Anh ấy đạt hạng nhất trong cuộc thi.|
 我的中文考试得分很高。|Điểm thi tiếng Trung của tôi rất cao.|
+
+@h3-10|你明天再把书还给我|Ngày mai bạn trả sách lại cho tôi
+%vocab
+数学|shùxué|danh|toán, môn Toán
+认真|rènzhēn|tính từ|nghiêm túc, chăm chỉ
+笔记|bǐjì|danh|ghi chép, vở ghi
+清楚|qīngchu|tính từ|rõ ràng, rõ
+黑板|hēibǎn|danh|bảng đen
+把|bǎ|giới từ|(đưa tân ngữ lên trước động từ)
+作业|zuòyè|danh|bài tập về nhà
+遍|biàn|lượng từ|lần (từ đầu đến cuối)
+提高|tígāo|động|nâng cao, cải thiện
+历史|lìshǐ|danh|lịch sử
+难|nán|tính từ|khó
+要求|yāoqiú|động|yêu cầu
+差|chà|tính từ|kém, tệ
+复习|fùxí|động|ôn tập
+外语|wàiyǔ|danh|ngoại ngữ
+当然|dāngrán|phó từ|đương nhiên, tất nhiên
+遇到|yùdào|động|gặp phải, gặp (tình cờ)
+办公室|bàngōngshì|danh|văn phòng
+页|yè|lượng từ|trang
+对话|duìhuà|danh|hội thoại, đối thoại
+明白|míngbai|động|hiểu, rõ
+讲|jiǎng|động|giảng, kể, nói
+句|jù|lượng từ|câu
+句子|jùzi|danh|câu
+年级|niánjí|danh|khối lớp, lớp
+后年|hòunián|danh|năm kia (năm sau nữa)
+一般|yìbān|tính từ|thông thường, nói chung
+努力|nǔlì|tính từ|chăm chỉ, nỗ lực
+%grammar
+## Câu chữ 把 (1): thay đổi vị trí|S + 把 + O + V + 在 / 到 + nơi chốn|把 đưa tân ngữ xác định lên trước động từ để nhấn mạnh hành động tác động lên nó làm vị trí thay đổi. Phó từ phủ định 不 / 没 và động từ năng nguyện đặt trước 把.
+请把手放在桌子上。|Hãy đặt tay lên bàn.
+我把手机放在包里了。|Tôi để điện thoại vào trong túi rồi.
+老师把生词写在黑板上了。|Cô giáo viết từ mới lên bảng.
+## Mẫu “在……上 / 中 / 下”|在 + danh từ / cụm từ + 上 / 中 / 下|在……上 chỉ phạm vi, phương diện; 在……中 chỉ phạm vi hay quá trình; 在……下 chỉ điều kiện, hoàn cảnh.
+在学习上，遇到什么问题都可以问我。|Về mặt học tập, gặp vấn đề gì cũng có thể hỏi tôi.
+在老师的帮助下，我的成绩提高了。|Dưới sự giúp đỡ của thầy cô, thành tích của tôi đã tiến bộ.
+在生活中，我们要多注意安全。|Trong cuộc sống, chúng ta cần chú ý an toàn nhiều hơn.
+## Câu chữ 把 (2): chuyển giao|S + 把 + O₁ + V + 给 + O₂|Biểu thị việc chuyển một vật xác định cho người khác, làm thay đổi quan hệ sở hữu.
+你明天再把书还给我。|Ngày mai bạn hãy trả sách lại cho tôi.
+我把礼物送给她了。|Tôi đã tặng quà cho cô ấy.
+请你把这本书带给老师。|Nhờ bạn mang quyển sách này cho thầy cô.
+%read
+你的数学书带了吗？|Bạn mang sách toán chưa?|
+妹妹做事情很认真。|Em gái làm việc rất nghiêm túc.|
+认真学习能提高成绩。|Chăm chỉ học tập có thể nâng cao thành tích.|
+我看不清楚黑板上的字。|Tôi không nhìn rõ chữ trên bảng.|看不清楚: không nhìn rõ (bổ ngữ khả năng).
+请你读一遍课文。|Mời bạn đọc bài khóa một lần.|
+回家后我要复习今天学习的内容。|Về nhà tôi phải ôn lại nội dung hôm nay.|
+你说了这么多，我还是不明白。|Bạn nói nhiều vậy mà tôi vẫn không hiểu.|
+她是一个很努力的人。|Cô ấy là một người rất chăm chỉ.|
+
+@h3-11|看来我没办法解决这个问题|Xem ra tôi không có cách giải quyết vấn đề này
+%vocab
+会议|huìyì|danh|cuộc họp, hội nghị
+经理|jīnglǐ|danh|giám đốc, quản lý
+开会|kāihuì|động|họp
+后天|hòutiān|danh|ngày kia
+地点|dìdiǎn|danh|địa điểm
+室|shì|hậu tố|phòng
+发|fā|động|gửi, phát
+笔记本电脑|bǐjìběn diànnǎo|danh|máy tính xách tay
+或者|huòzhě|liên từ|hoặc
+声音|shēngyīn|danh|giọng, âm thanh
+看来|kànlái|động|xem ra, có vẻ
+办法|bànfǎ|danh|cách, biện pháp
+解决|jiějué|động|giải quyết
+只能|zhǐnéng|phó từ|chỉ có thể, đành phải
+别人|biérén|đại từ|người khác
+请假|qǐngjià|động|xin nghỉ phép
+同事|tóngshì|danh|đồng nghiệp
+休假|xiūjià|động|nghỉ phép
+怕|pà|động|sợ, e rằng
+邮箱|yóuxiāng|danh|hộp thư điện tử
+愿意|yuànyì|năng nguyện|bằng lòng, muốn
+城市|chéngshì|danh|thành phố
+离开|líkāi|động|rời đi, rời khỏi
+机会|jīhuì|danh|cơ hội
+为|wèi|giới từ|vì, cho
+生活|shēnghuó|danh|cuộc sống; sống
+或|huò|liên từ|hoặc
+%grammar
+## Câu hỏi lựa chọn 还是 và 或者|A 还是 B ? ; A 或者 B|还是 dùng trong câu hỏi, đưa ra hai hay nhiều lựa chọn để người nghe chọn một. 或者 dùng trong câu trần thuật, nghĩa là “hoặc”.
+我们用会议室的电脑还是自己的笔记本电脑？|Chúng ta dùng máy tính phòng họp hay laptop của mình?
+会议室的电脑或者自己的电脑都可以。|Máy phòng họp hoặc máy của mình đều được.
+你想喝茶还是喝咖啡？|Bạn muốn uống trà hay cà phê?
+## Cụm cố định “看来”|看来 + kết luận|Sau khi quan sát, suy nghĩ, người nói đưa ra phân tích hoặc suy đoán về tình hình hiện tại: “xem ra”.
+看来我没办法解决这个问题。|Xem ra tôi không có cách giải quyết vấn đề này.
+看来今天不下雨。|Xem ra hôm nay không mưa.
+看来这个方法很好。|Xem ra cách này rất hay.
+## Câu chữ 把 (3): tạo kết quả|S + 把 + O + V + bổ ngữ kết quả|Hành động tác động lên người hay vật xác định và gây ra một kết quả hoặc thay đổi nào đó.
+你帮我把电脑接好吧。|Bạn giúp tôi nối máy tính cho xong nhé.
+我把作业写完了。|Tôi làm xong bài tập rồi.
+请把门关好。|Xin hãy đóng cửa lại cẩn thận.
+## Mẫu “对……来说”|对 + người / đối tượng + 来说，……|Chỉ rõ đối tượng mà quan điểm, cảm nhận hay tình huống được nói đến: “đối với… mà nói”.
+对我来说，生活也很重要。|Đối với tôi, cuộc sống cũng rất quan trọng.
+对孩子来说，这本书有点儿难。|Đối với trẻ em, quyển sách này hơi khó.
+对学生来说，认真学习最重要。|Đối với học sinh, chăm chỉ học tập là quan trọng nhất.
+%read
+下午的会议，我不能去参加了。|Cuộc họp chiều nay tôi không thể tham dự được.|
+她是公司里最年轻的经理。|Cô ấy là giám đốc trẻ nhất công ty.|
+请在纸上写下时间和地点。|Hãy viết thời gian và địa điểm lên giấy.|
+你可以给我写信，或者打电话。|Bạn có thể viết thư cho tôi hoặc gọi điện.|
+没有车，我们只能走路。|Không có xe, chúng ta chỉ có thể đi bộ.|
+我身体不太舒服，想请一天假。|Tôi hơi mệt, muốn xin nghỉ một ngày.|
+请大家把作业发到老师的邮箱。|Mời mọi người gửi bài tập vào hộp thư của thầy.|
+这是一个很好的机会。|Đây là một cơ hội rất tốt.|
+
+@h3-12|这个季节天气变化很快|Mùa này thời tiết thay đổi rất nhanh
+%vocab
+街|jiē|danh|phố, đường phố
+开花|kāihuā|động|nở hoa
+公园|gōngyuán|danh|công viên
+船|chuán|danh|thuyền
+工作日|gōngzuòrì|danh|ngày làm việc
+地方|dìfang|danh|nơi, chỗ, địa điểm
+刚才|gāngcái|danh|vừa nãy, lúc nãy
+刮|guā|động|thổi (gió)
+风|fēng|danh|gió
+新闻|xīnwén|danh|tin tức
+伞|sǎn|danh|ô, dù
+借|jiè|động|mượn, cho mượn
+把|bǎ|lượng từ|cái (đồ vật có cán, có tay cầm)
+雨衣|yǔyī|danh|áo mưa
+变|biàn|động|thay đổi, biến đổi
+季节|jìjié|danh|mùa, thời vụ
+变化|biànhuà|danh|sự thay đổi; thay đổi
+冬天|dōngtiān|danh|mùa đông
+常常|chángcháng|phó từ|thường xuyên
+关注|guānzhù|động|quan tâm, theo dõi
+四季|sìjì|danh|bốn mùa
+春天|chūntiān|danh|mùa xuân
+夏天|xiàtiān|danh|mùa hè
+凉快|liángkuai|tính từ|mát mẻ
+秋天|qiūtiān|danh|mùa thu
+叶子|yèzi|danh|lá cây
+变成|biànchéng|động|trở thành, biến thành
+%grammar
+## Câu phức lựa chọn “或者……，或者……”|或者 + A，或者 + B|Biểu thị chọn một trong hai hay nhiều khả năng, thường dùng trong khẩu ngữ.
+或者明天去，或者后天去，我给你打电话。|Hoặc mai đi, hoặc ngày kia đi, tôi sẽ gọi điện cho bạn.
+我们或者今天去电影院看电影，或者明天在家看电影。|Chúng ta hoặc hôm nay ra rạp xem phim, hoặc mai xem phim ở nhà.
+## Nghĩa mở rộng của bổ ngữ xu hướng (2): 起来|động từ / tính từ + 起来 ; động từ + tân ngữ xen giữa 起 và 来|起来 đặt sau động từ hay tính từ, biểu thị hành động bắt đầu diễn ra hoặc chuyển sang trạng thái mới. Nếu động từ có tân ngữ thì tân ngữ đứng giữa 起 và 来.
+雨已经下起来了。|Mưa đã bắt đầu rơi rồi.
+最近天气热起来了。|Dạo này trời bắt đầu nóng lên.
+怎么突然就刮起风来了？|Sao đột nhiên nổi gió lên vậy?
+## Phó từ phạm vi “就”|就 + động từ + số lượng|Đặt trước động từ có số lượng để người nói nhấn mạnh số lượng ít, mức độ nhẹ, thời gian ngắn hoặc sớm hơn mong đợi.
+北京常常下雪，但听说今年就下了一次。|Bắc Kinh thường có tuyết, nhưng nghe nói năm nay mới có một lần.
+他昨天就看了十分钟书。|Hôm qua anh ấy chỉ đọc sách có mười phút.
+我每天书包里都放着雨伞，就今天没带。|Ngày nào tôi cũng để ô trong cặp, chỉ riêng hôm nay không mang.
+## Nghĩa mở rộng của bổ ngữ xu hướng (3): 下来|động từ / tính từ + 下来|下来 đặt sau động từ hay tính từ, có thể biểu thị sự việc được giữ lại, cố định lại từ một lúc nào đó, hoặc chuyển sang trạng thái yên tĩnh, chậm lại.
+这一年多住下来，我还是更喜欢北京的四季。|Ở lại hơn một năm nay, tôi vẫn thích bốn mùa Bắc Kinh hơn.
+请把这个电话号码记下来。|Hãy ghi số điện thoại này lại.
+听了老师的话，大家都安静下来了。|Nghe lời cô giáo, mọi người đều yên lặng lại.
+%read
+这条街上有很多商店。|Trên con phố này có nhiều cửa hàng.|
+学校里的树开花了，很漂亮。|Cây trong trường nở hoa rồi, rất đẹp.|
+他工作日很忙，周末才有时间休息。|Ngày thường anh ấy rất bận, cuối tuần mới có thời gian nghỉ.|
+今天刮风，有点儿冷。|Hôm nay có gió, hơi lạnh.|
+您好，我想借本书。|Chào chị, tôi muốn mượn một quyển sách.|
+房间里有一把椅子。|Trong phòng có một cái ghế.|把 là lượng từ cho vật có cán, tay cầm.
+这个季节的水果很好吃。|Trái cây mùa này rất ngon.|
+北京一年四季的天气都不一样。|Thời tiết bốn mùa ở Bắc Kinh đều không giống nhau.|
+秋天，树上的叶子变黄了。|Mùa thu, lá trên cây đã chuyển vàng.|
+
+@h3-13|我的新邻居来自英国|Người hàng xóm mới của tôi đến từ nước Anh
+%vocab
+请客|qǐngkè|động|mời khách, đãi khách
+南方|nánfāng|danh|miền Nam
+北方|běifāng|danh|miền Bắc
+做法|zuòfǎ|danh|cách làm
+不同|bùtóng|tính từ|khác nhau, không giống
+加|jiā|động|thêm, cộng
+的话|dehuà|trợ từ|nếu… (的话)
+做客|zuòkè|động|đến chơi nhà, làm khách
+邻居|línjū|danh|hàng xóm
+放心|fàngxīn|động|yên tâm
+酒|jiǔ|danh|rượu
+放|fàng|động|đặt, để, cho vào
+客人|kèrén|danh|khách
+晚会|wǎnhuì|danh|dạ tiệc, tiệc tối, chương trình văn nghệ
+礼物|lǐwù|danh|quà tặng
+画家|huàjiā|danh|họa sĩ
+盘子|pánzi|danh|cái đĩa
+一边|yìbiān|phó từ|vừa… (vừa…)
+聊天儿|liáotiānr|động|trò chuyện, tán gẫu
+来自|láizì|động|đến từ
+夫妻|fūqī|danh|vợ chồng
+直到|zhídào|động|cho đến khi, mãi đến
+地图|dìtú|danh|bản đồ
+点|diǎn|danh|chấm, điểm
+感到|gǎndào|động|cảm thấy
+东方|dōngfāng|danh|phương Đông
+文化|wénhuà|danh|văn hóa
+英国|Yīngguó|danh|nước Anh
+%grammar
+## Câu phức giả định “……的话，就……”|(如果) + giả thiết + 的话，就 + kết quả|Vế đầu nêu giả thiết, vế sau nêu kết quả hoặc kết luận, dùng nhiều trong khẩu ngữ. Có thể thêm 如果 ở đầu vế thứ nhất.
+你们有时间的话，就来我家做客。|Nếu các bạn có thời gian thì đến nhà tôi chơi.
+如果明天不下雨的话，我们就去公园。|Nếu ngày mai không mưa thì chúng ta sẽ đi công viên.
+你饿的话，就点外卖吧。|Nếu đói thì gọi đồ ăn về đi.
+## Câu chữ 把 (4): bổ ngữ xu hướng, trạng thái|S + 把 + O + V + bổ ngữ xu hướng / trạng thái|Sau động từ trong câu chữ 把 dùng bổ ngữ xu hướng hoặc bổ ngữ trạng thái, biểu thị hành động làm vị trí hay trạng thái của người, vật xác định thay đổi.
+我把饮料和酒都放进冰箱里了。|Tôi đã để đồ uống và rượu vào tủ lạnh rồi.
+你把声音开得太大了。|Bạn bật tiếng to quá.
+我去把盘子拿过来。|Tôi đi lấy đĩa qua đây.
+## Câu phức đẳng lập “一边……，一边……”|一边 + động từ 1，一边 + động từ 2|Biểu thị hai hành động diễn ra đồng thời, có thể rút gọn thành 边……边……
+咱们一边吃蛋糕，一边聊天儿吧。|Chúng ta vừa ăn bánh vừa trò chuyện nhé.
+我喜欢一边跑步，一边听音乐。|Tôi thích vừa chạy bộ vừa nghe nhạc.
+你不应该边开车边打电话。|Bạn không nên vừa lái xe vừa gọi điện thoại.
+%read
+昨天你请客，今天我请客。|Hôm qua bạn mời, hôm nay tôi mời.|
+王阿姨是南方人。|Dì Vương là người miền Nam.|
+南方和北方的天气不同。|Thời tiết miền Nam và miền Bắc không giống nhau.|
+你能告诉我这个菜的做法吗？|Bạn có thể cho tôi biết cách làm món này không?|
+欢迎你来我家做客。|Hoan nghênh bạn đến nhà tôi chơi.|
+您放心，我到了北京就给您打电话。|Chị yên tâm, tôi đến Bắc Kinh sẽ gọi điện cho chị.|
+谢谢你送我的生日礼物。|Cảm ơn món quà sinh nhật bạn tặng tôi.|
+她很喜欢和别人聊天儿。|Cô ấy rất thích trò chuyện với người khác.|
+我对东方的文化很感兴趣。|Tôi rất hứng thú với văn hóa phương Đông.|
+
+@h3-14|这本书被别人借走了|Quyển sách này bị người khác mượn mất rồi
+%vocab
+词典|cídiǎn|danh|từ điển
+最好|zuìhǎo|phó từ|tốt nhất là
+节|jié|lượng từ|tiết (học)
+图书馆|túshūguǎn|danh|thư viện
+被|bèi|giới từ|bị (câu bị động)
+名人|míngrén|danh|người nổi tiếng
+故事|gùshi|danh|câu chuyện
+然后|ránhòu|liên từ|sau đó, rồi
+报纸|bàozhǐ|danh|báo
+忘记|wàngjì|động|quên
+电子书|diànzǐshū|danh|sách điện tử
+女生|nǚshēng|danh|nữ sinh
+表演|biǎoyǎn|động|biểu diễn
+节目|jiémù|danh|tiết mục, chương trình
+怎么办|zěnmebàn|cụm|làm sao, phải làm thế nào
+校长|xiàozhǎng|danh|hiệu trưởng
+面前|miànqián|danh|trước mặt
+有些|yǒuxiē|phó từ|hơi, một chút
+相信|xiāngxìn|động|tin, tin tưởng
+新年|xīnnián|danh|năm mới
+班级|bānjí|danh|lớp học
+跳|tiào|động|nhảy
+留学生|liúxuéshēng|danh|lưu học sinh, du học sinh
+最后|zuìhòu|danh|cuối cùng
+一块儿|yíkuàir|phó từ|cùng nhau
+网站|wǎngzhàn|danh|trang web
+视频|shìpín|danh|video
+%grammar
+## Câu bị động (1): 被|S + 被 + (tân ngữ) + động từ + thành phần khác|Câu chữ 被 biểu thị nghĩa bị động, nhấn mạnh chủ ngữ chịu tác động của hành động, sắc thái thường là bị động, bất đắc dĩ hoặc tiêu cực. Phó từ và động từ năng nguyện đặt trước 被; tân ngữ sau 被 có thể lược bỏ.
+这本书被别人借走了。|Quyển sách này bị người khác mượn đi rồi.
+我的词典被她拿走了。|Từ điển của tôi bị cô ấy lấy đi rồi.
+我昨天买的西瓜被他们吃了。|Dưa hấu tôi mua hôm qua bị họ ăn mất rồi.
+## Câu phức nối tiếp “先……，再 / 然后……”|先 + A，再 / 然后 + B|Các vế câu biểu thị thứ tự trước sau của các hành động.
+我要先去图书馆借书，然后去游泳。|Tôi phải đến thư viện mượn sách trước, sau đó đi bơi.
+你先去买门票，再来这里找我。|Bạn đi mua vé vào cửa trước, rồi hãy đến đây tìm tôi.
+下班以后，她先去了超市，然后去了公园。|Sau giờ làm, cô ấy đến siêu thị trước rồi mới đến công viên.
+## Mẫu “×什么(啊)”|động từ / tính từ + 什么(啊)|Dùng để phủ nhận sự lo lắng, nghi ngờ của đối phương hoặc nhấn mạnh sự thật, mang giọng phản bác nhẹ hoặc trấn an.
+紧张什么啊，我们都喜欢听你唱歌。|Căng thẳng gì chứ, ai cũng thích nghe bạn hát.
+着急什么，时间还早呢。|Vội gì chứ, còn sớm mà.
+怕什么，有我在呢。|Sợ gì chứ, có tôi ở đây mà.
+%read
+学习中文，你需要一本中文词典。|Học tiếng Trung, bạn cần một quyển từ điển tiếng Trung.|
+外面冷，你最好多穿衣服。|Bên ngoài lạnh, tốt nhất bạn nên mặc thêm áo.|
+周一我有三节课。|Thứ Hai tôi có ba tiết học.|节: lượng từ cho tiết học.
+妈妈常常给我讲故事。|Mẹ thường kể chuyện cho tôi.|
+他忘记了我的名字。|Anh ấy quên tên của tôi.|
+她在晚会上表演跳舞。|Cô ấy biểu diễn nhảy múa tại buổi tiệc.|
+爸爸妈妈一直相信我。|Bố mẹ luôn tin tưởng tôi.|
+这是一个中文学习网站。|Đây là một trang web học tiếng Trung.|
+她喜欢用手机看视频。|Cô ấy thích dùng điện thoại xem video.|
+
+@h3-15|我是半个南京人|Tôi là nửa người Nam Kinh
+%vocab
+蓝|lán|tính từ|xanh lam, xanh da trời
+段|duàn|lượng từ|đoạn, quãng, chặng
+附近|fùjìn|danh|gần đây, vùng lân cận
+马路|mǎlù|danh|đường phố, lòng đường
+平时|píngshí|danh|ngày thường, bình thường
+放学|fàngxué|động|tan học
+游戏|yóuxì|danh|trò chơi, game
+老人|lǎorén|danh|người cao tuổi
+根据|gēnjù|giới từ|căn cứ vào, dựa theo
+了解|liǎojiě|động|hiểu, tìm hiểu
+可是|kěshì|liên từ|nhưng, tuy nhiên
+以上|yǐshàng|danh|trở lên, phía trên
+有名|yǒumíng|tính từ|nổi tiếng
+景点|jǐngdiǎn|danh|danh lam, điểm tham quan
+游客|yóukè|danh|du khách
+外地|wàidì|danh|nơi khác, địa phương khác
+聊|liáo|động|trò chuyện, tán gẫu
+南京|Nánjīng|danh|Nam Kinh
+河|hé|danh|sông
+关系|guānxi|danh|quan hệ, liên quan
+养|yǎng|động|nuôi, nuôi dưỡng
+黄河|Huánghé|danh|sông Hoàng Hà
+西北|xīběi|danh|tây bắc
+经过|jīngguò|động|đi qua, trải qua
+草地|cǎodì|danh|bãi cỏ, đồng cỏ
+遇见|yùjiàn|động|gặp (tình cờ)
+%grammar
+## Giới từ “根据”|根据 + căn cứ，……|根据 dẫn ra căn cứ hoặc lý do của sự việc: “căn cứ vào, dựa theo”.
+这几年小区根据他们的需要，有了很多变化。|Mấy năm nay khu dân cư dựa theo nhu cầu của họ đã có nhiều thay đổi.
+根据要求，我们必须参加明天的会议。|Theo yêu cầu, chúng ta phải tham dự cuộc họp ngày mai.
+老师根据每个学生的兴趣，选择了不一样的书。|Thầy cô căn cứ sở thích của từng học sinh để chọn những quyển sách khác nhau.
+## Lặp số lượng “số + lượng từ + số + lượng từ”|số từ + lượng từ + số từ + lượng từ (+ 地) + động từ|Cụm số lượng có thể lặp lại làm trạng ngữ, thường nói cách thức thực hiện hành động, giúp câu sinh động hơn, ví dụ 一点儿一点儿, 一个一个, 一句一句.
+我得一点儿一点儿给您讲。|Tôi phải kể cho chị nghe từng chút một.
+一句一句慢慢说。|Nói từng câu một thật chậm.
+同学们一个一个地走进教室。|Các bạn học sinh lần lượt từng người đi vào lớp.
+## Cụm “在……看来”|在 + người / nhóm người + 看来，……|Nêu quan điểm, cách nhìn của một cá nhân hay một nhóm người: “theo… thì”.
+在我们中国人看来，黄河像妈妈一样，养了我们几千年。|Theo người Trung Quốc chúng tôi, sông Hoàng Hà như người mẹ, đã nuôi dưỡng chúng tôi mấy nghìn năm.
+在同事们看来，她工作非常认真。|Theo các đồng nghiệp, cô ấy làm việc rất nghiêm túc.
+在我看来，每天读书是一种很好的习惯。|Theo tôi, đọc sách mỗi ngày là một thói quen rất tốt.
+## Cụm “不一会儿”|不一会儿，…… / …… 不一会儿就……|Chỉ khoảng thời gian rất ngắn, làm trạng ngữ trong câu, thường dùng trong khẩu ngữ: “chẳng bao lâu”.
+难过的事情不一会儿就忘了。|Chuyện buồn chẳng bao lâu là quên.
+不一会儿，张校长就来了。|Chẳng bao lâu sau, hiệu trưởng Trương đã đến.
+我等了不一会儿，车就来了。|Tôi chờ chưa được bao lâu thì xe đã đến.
+%read
+这把蓝色的伞是我的。|Chiếc ô màu xanh này là của tôi.|
+请问附近有超市吗？|Xin hỏi gần đây có siêu thị không?|
+过马路一定要看清楚红绿灯。|Qua đường nhất định phải nhìn rõ đèn giao thông.|
+你们什么时候放学？|Khi nào các bạn tan học?|
+我不了解北京的历史，可以给我介绍一下吗？|Tôi không hiểu rõ lịch sử Bắc Kinh, bạn giới thiệu giúp tôi được không?|
+我想去公园玩，可是外面下雨了。|Tôi muốn đi công viên chơi, nhưng bên ngoài đang mưa.|
+我家养了一只可爱的小狗。|Nhà tôi nuôi một chú chó con rất đáng yêu.|
+我在公园遇见了老同学。|Tôi gặp bạn học cũ ở công viên.|
+公园附近有一条河。|Gần công viên có một con sông.|
+
+@h3-16|我听说有的熊猫出国了|Tôi nghe nói có một số gấu trúc đã ra nước ngoài
+%vocab
+脏|zāng|tính từ|bẩn
+可爱|kě'ài|tính từ|đáng yêu, dễ thương
+一会儿|yíhuìr|danh|một lát, một lúc
+脚|jiǎo|danh|chân (bàn chân)
+照顾|zhàogù|động|chăm sóc, trông nom
+好像|hǎoxiàng|động|giống như, hình như
+认得|rènde|động|nhận ra, quen biết
+周末|zhōumò|danh|cuối tuần
+动物园|dòngwùyuán|danh|sở thú, vườn thú
+动物|dòngwù|danh|động vật
+大熊猫|dàxióngmāo|danh|gấu trúc lớn
+奇怪|qíguài|tính từ|lạ, kỳ lạ
+其实|qíshí|phó từ|thật ra, thực ra
+竹子|zhúzi|danh|tre, trúc
+国宝|guóbǎo|danh|quốc bảo
+全|quán|tính từ|toàn bộ, cả
+野生|yěshēng|tính từ|hoang dã
+关于|guānyú|giới từ|về, liên quan đến
+饱|bǎo|tính từ|no
+张|zhāng|động|mở, há (张嘴)
+嘴|zuǐ|danh|miệng
+身边|shēnbiān|danh|bên cạnh, bên mình
+半天|bàntiān|danh|nửa ngày, rất lâu
+脸|liǎn|danh|mặt, khuôn mặt
+大人|dàrén|danh|người lớn
+喜爱|xǐ'ài|động|yêu thích
+%grammar
+## Câu ghép đẳng lập “一会儿……，一会儿……”|一会儿 + A，一会儿 + B|Diễn tả trong thời gian ngắn lần lượt xảy ra các hành động khác nhau, hoặc trạng thái đổi qua đổi lại giữa hai tình huống đối lập.
+它一会儿在你脚边睡觉，一会儿在你身上爬。|Lúc thì nó ngủ bên chân bạn, lúc thì bò lên người bạn.
+这只大熊猫一会儿爬上去，一会儿跳下来。|Chú gấu trúc này lúc thì trèo lên, lúc lại nhảy xuống.
+天气一会儿冷，一会儿热。|Thời tiết lúc lạnh lúc nóng.
+## Giới từ “关于”|关于 + danh từ / cụm danh từ，……|Dẫn ra đối tượng hoặc nội dung được đề cập: “về, liên quan đến”.
+关于这个问题，我得慢慢给你讲。|Về vấn đề này, tôi phải từ từ giảng cho bạn.
+关于他的要求，我们还要开会以后再决定。|Về yêu cầu của anh ấy, chúng tôi còn phải họp xong mới quyết định.
+我想买一本关于旅游的书。|Tôi muốn mua một quyển sách về du lịch.
+## Cụm cố định “一般来说”|一般来说，……|Nghĩa là “nói chung, thông thường”, chỉ tình huống phổ biến hoặc quy luật chung, thường đứng đầu câu.
+一般来说，熊猫每天要睡很多次觉。|Nói chung, gấu trúc mỗi ngày phải ngủ rất nhiều lần.
+一般来说，周末公园里人比较多。|Nói chung, cuối tuần trong công viên khá đông người.
+一般来说，我晚上十一点睡觉。|Thông thường tôi đi ngủ lúc mười một giờ tối.
+## So sánh (11): 比 + 多 / 少 / 早 / 晚 + động từ|A + 比 + B + 多 / 少 / 早 / 晚 + động từ + cụm số lượng|Trong câu so sánh dùng 比, khi vị ngữ là động từ thường có thể thêm 多, 少, 早, 晚 trước động từ để nói chênh lệch về số lượng hoặc thời gian giữa hai đối tượng.
+冬天比夏天早关一个小时。|Mùa đông đóng cửa sớm hơn mùa hè một tiếng.
+今天我比平时多睡了两个小时。|Hôm nay tôi ngủ nhiều hơn bình thường hai tiếng.
+他比我晚到了十分钟。|Anh ấy đến muộn hơn tôi mười phút.
+%read
+这个孩子很可爱。|Đứa trẻ này rất đáng yêu.|
+妈妈在照顾生病的妹妹。|Mẹ đang chăm sóc em gái bị ốm.|
+小孩子都喜欢去动物园。|Trẻ con đều thích đến sở thú.|
+大熊猫最喜欢吃竹子。|Gấu trúc lớn thích ăn tre nhất.|
+其实，这个问题很简单。|Thật ra vấn đề này rất đơn giản.|
+大熊猫是中国的国宝。|Gấu trúc lớn là quốc bảo của Trung Quốc.|
+我们全家都喜欢旅游。|Cả nhà chúng tôi đều thích du lịch.|
+我已经饱了，不能再吃了。|Tôi no rồi, không ăn thêm được nữa.|
+
+@h3-17|我要多向认真的人学习|Tôi phải học hỏi nhiều hơn từ những người chăm chỉ
+%vocab
+向|xiàng|giới từ|hướng về, đối với
+楼梯|lóutī|danh|cầu thang
+害怕|hàipà|động|sợ, sợ hãi
+生气|shēngqì|động|tức giận
+常见|chángjiàn|tính từ|thường gặp, phổ biến
+聪明|cōngming|tính từ|thông minh
+错|cuò|danh|lỗi, sai
+认为|rènwéi|động|cho rằng, nghĩ rằng
+到处|dàochù|phó từ|khắp nơi
+继续|jìxù|động|tiếp tục
+同意|tóngyì|động|đồng ý
+可|kě|liên từ|nhưng
+屋子|wūzi|danh|căn phòng, căn nhà
+有关|yǒuguān|động|liên quan, có liên quan
+关机|guānjī|động|tắt máy
+前天|qiántiān|danh|hôm kia
+留学|liúxué|động|du học
+国家|guójiā|danh|đất nước, quốc gia
+比如|bǐrú|động|ví dụ, chẳng hạn
+查|chá|động|tra cứu, kiểm tra
+有用|yǒuyòng|tính từ|có ích, hữu dụng
+容易|róngyì|tính từ|dễ
+回答|huídá|động|trả lời
+方向|fāngxiàng|danh|phương hướng
+只有|zhǐyǒu|liên từ|chỉ có
+真正|zhēnzhèng|phó từ|thật sự, chân chính
+难题|nántí|danh|vấn đề khó, câu hỏi khó
+%grammar
+## Giới từ “向”|向 + đại từ / danh từ / cụm danh từ + động từ|Biểu thị phương hướng hoặc đối tượng của hành động: “hướng về, đối với”.
+别再向前走了。|Đừng đi về phía trước nữa.
+以后我要多向认真的人学习。|Sau này tôi phải học hỏi nhiều hơn từ những người nghiêm túc.
+孩子一看见妈妈，就向她跑过去了。|Đứa trẻ vừa thấy mẹ là chạy về phía mẹ.
+## Câu hỏi phản vấn “不是……吗？”|不是 + … + 吗？|Hình thức phủ định nhưng biểu đạt ý khẳng định; dùng để nói sự không hiểu hoặc không hài lòng, đôi khi để nhắc nhở hay xác nhận.
+你不是喜欢玩电脑吗？|Chẳng phải bạn thích chơi máy tính sao?
+你不是说今天有时间吗？|Chẳng phải bạn nói hôm nay có thời gian sao?
+这不是你的书吗？|Đây chẳng phải sách của bạn sao?
+## Câu phức tăng tiến “……，更……”|A，更 + B|Vế thứ hai biểu thị mức độ sâu thêm một bậc so với vế thứ nhất.
+我还没想好学什么，更没想好去哪个国家。|Tôi còn chưa nghĩ ra học gì, càng chưa nghĩ ra sẽ đi nước nào.
+想提高中文水平要多听多看，更要多说多练。|Muốn nâng cao trình độ tiếng Trung phải nghe, xem nhiều, càng phải nói và luyện nhiều.
+他会说英语，更会说汉语。|Anh ấy biết nói tiếng Anh, còn nói tiếng Trung càng giỏi.
+## Câu điều kiện “只有……，才……”|只有 + điều kiện duy nhất，才 + kết quả|Sau 只有 là điều kiện duy nhất để đạt kết quả; thiếu điều kiện này thì không có kết quả sau 才.
+只有想清楚自己真正喜欢什么，才能做出最合适的选择。|Chỉ khi nghĩ rõ mình thực sự thích gì mới có thể đưa ra lựa chọn phù hợp nhất.
+只有多练习，你的中文水平才能提高。|Chỉ có luyện tập nhiều thì trình độ tiếng Trung của bạn mới nâng cao được.
+只有努力，才能有好成绩。|Chỉ có nỗ lực mới có thành tích tốt.
+%read
+你向前走就能看到那家超市。|Bạn đi về phía trước là thấy siêu thị đó.|
+我害怕一个人在家。|Tôi sợ ở nhà một mình.|
+小雪是一个聪明的孩子。|Tiểu Tuyết là một đứa trẻ thông minh.|
+对不起，这是我的错。|Xin lỗi, đây là lỗi của tôi.|
+我认为明天的会议最好让老张去。|Tôi cho rằng cuộc họp ngày mai tốt nhất để lão Trương đi.|
+春天到处都是漂亮的花。|Mùa xuân đâu đâu cũng là hoa đẹp.|
+睡觉前我会把手机关机。|Trước khi ngủ tôi sẽ tắt điện thoại.|
+他明年就要去中国留学了。|Sang năm anh ấy sẽ đi Trung Quốc du học.|
+我上网查一下这个问题。|Tôi lên mạng tra cứu vấn đề này một chút.|
+他认真回答了老师的问题。|Anh ấy nghiêm túc trả lời câu hỏi của thầy.|

@@ -1,6 +1,6 @@
 # Kiến thức HSK — mục lục
 
-Tổng: 33 bài.
+Tổng: 49 bài.
 
 ## Phát âm
 
@@ -41,3 +41,21 @@ Tổng: 33 bài.
 - [HSK 2 · Bài 13 — 我们爱上中文课](h2-13.md) — 13 từ, 3 điểm ngữ pháp
 - [HSK 2 · Bài 14 — 一个人过年多没意思啊](h2-14.md) — 12 từ, 3 điểm ngữ pháp
 - [HSK 2 · Bài 15 — 我想再去一次中国](h2-15.md) — 12 từ, 3 điểm ngữ pháp
+## HSK 3
+
+- [HSK 3 · Bài 1 — 我们去机场接你们](h3-01.md) — 27 từ, 3 điểm ngữ pháp
+- [HSK 3 · Bài 2 — 你们想吃什么就点什么](h3-02.md) — 28 từ, 3 điểm ngữ pháp
+- [HSK 3 · Bài 4 — 这家宾馆跟别的都不一样](h3-04.md) — 28 từ, 3 điểm ngữ pháp
+- [HSK 3 · Bài 5 — 这样的照片才好看](h3-05.md) — 27 từ, 4 điểm ngữ pháp
+- [HSK 3 · Bài 6 — 高铁上还可以点外卖](h3-06.md) — 26 từ, 3 điểm ngữ pháp
+- [HSK 3 · Bài 7 — 那条裙子比短裤更好看](h3-07.md) — 27 từ, 4 điểm ngữ pháp
+- [HSK 3 · Bài 8 — 今天我出院了](h3-08.md) — 28 từ, 4 điểm ngữ pháp
+- [HSK 3 · Bài 9 — 打不好没关系](h3-09.md) — 27 từ, 3 điểm ngữ pháp
+- [HSK 3 · Bài 10 — 你明天再把书还给我](h3-10.md) — 28 từ, 3 điểm ngữ pháp
+- [HSK 3 · Bài 11 — 看来我没办法解决这个问题](h3-11.md) — 27 từ, 4 điểm ngữ pháp
+- [HSK 3 · Bài 12 — 这个季节天气变化很快](h3-12.md) — 27 từ, 4 điểm ngữ pháp
+- [HSK 3 · Bài 13 — 我的新邻居来自英国](h3-13.md) — 28 từ, 3 điểm ngữ pháp
+- [HSK 3 · Bài 14 — 这本书被别人借走了](h3-14.md) — 27 từ, 3 điểm ngữ pháp
+- [HSK 3 · Bài 15 — 我是半个南京人](h3-15.md) — 26 từ, 4 điểm ngữ pháp
+- [HSK 3 · Bài 16 — 我听说有的熊猫出国了](h3-16.md) — 26 từ, 4 điểm ngữ pháp
+- [HSK 3 · Bài 17 — 我要多向认真的人学习](h3-17.md) — 27 từ, 4 điểm ngữ pháp
